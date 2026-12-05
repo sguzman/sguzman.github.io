@@ -14,8 +14,15 @@ jobs:
           fetch-depth: 0
       - uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: latest
+          hugo-version: "0.171.0"
           extended: true
+      - name: Install pinned Dart Sass
+        run: |
+          curl --fail --location --retry 3 https://github.com/sass/dart-sass/releases/download/1.97.3/dart-sass-1.97.3-linux-x64.tar.gz -o "$RUNNER_TEMP/dart-sass.tar.gz"
+          echo "049bb0a0171a776b82cbd1b0a644e43fbeafe8a67e851c077e2f0d1da6f28a86  $RUNNER_TEMP/dart-sass.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/dart-sass.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/dart-sass/sass" --version
       - name: Build preview
         run: hugo --minify
       - name: Validate generated preview
