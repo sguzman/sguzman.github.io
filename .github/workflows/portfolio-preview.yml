@@ -40,6 +40,9 @@ jobs:
           done
           test -s public/projects/index.html
           test -s public/index.html
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.16.0"
       - name: Browser screenshots and layout checks
         run: bash scripts/portfolio-preview-qa.sh public preview-qa
       - name: Upload visual evidence
