@@ -5,6 +5,7 @@
 {{- range $data.entries -}}
   {{- $e := . -}}
   {{- $section := index (where $data.sections "id" $e.category) 0 -}}
-  {{- $searchable = $searchable | append (dict "title" $e.title "summary" $e.summary "permalink" (printf "/work/%s/" $e.slug | relURL) "section" $section.title "tags" $e.tags) -}}
+  {{- $progress := index hugo.Data.portfolio_progress.entries $e.slug -}}
+  {{- $searchable = $searchable | append (dict "title" $e.title "summary" $e.summary "permalink" (printf "/work/%s/" $e.slug | relURL) "section" $section.title "tags" $e.tags "completion" $progress) -}}
 {{- end -}}
 {{- $searchable | jsonify -}}

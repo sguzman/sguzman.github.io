@@ -1,0 +1,12 @@
+{{- $p := index hugo.Data.portfolio_progress.entries .slug -}}
+<div class="pf-progress" data-progress="{{ if $p }}{{ $p.percent }}{{ else }}unknown{{ end }}">
+{{ if $p }}
+  <div class="pf-progress-label"><strong>{{ $p.percent }}%</strong><span>{{ $p.status }}</span></div>
+  <progress value="{{ $p.percent }}" max="100" aria-label="Completion of {{ $p.scope }}">{{ $p.percent }}%</progress>
+  <small>{{ $p.scope }}</small>
+  {{ if .detail }}<p>{{ $p.note }}</p><small>Assessed {{ $p.assessed }} · <a href="{{ $p.evidence }}">Assessment evidence</a></small>{{ end }}
+{{ else }}
+  <span>Completion: Not assessed</span>
+  {{ if .detail }}<p>No evidence-backed percentage has been assigned to a defined scope yet.</p>{{ end }}
+{{ end }}
+</div>

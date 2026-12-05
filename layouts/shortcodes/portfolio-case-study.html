@@ -12,6 +12,7 @@
   <nav aria-label="Breadcrumb" class="pf-nav"><a href="{{ "projects/" | relURL }}">Projects</a><a href="{{ printf "projects/#%s" $section.id | relURL }}">{{ $section.title }}</a></nav>
   <p class="pf-kicker">{{ $section.title }} / Project exhibit</p>
   <p class="pf-intro">{{ $project.summary }}</p>
+  <section aria-labelledby="pf-completion"><h2 id="pf-completion">Completion</h2>{{ partial "portfolio/progress.html" (dict "slug" $id "detail" true) }}</section>
   {{ range where hugo.Data.portfolio_media.entries "slug" $id }}
     {{ partial "portfolio/exhibit.html" . }}
   {{ end }}

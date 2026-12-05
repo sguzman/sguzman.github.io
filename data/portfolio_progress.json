@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": {
+    "collatz-hard": {
+      "percent": 100,
+      "scope": "CH-04 Rev A digital engineering package and presentation",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/collatz-hard/blob/8d5a40c0e652ed68110bd4beb3fbac200e90d241/docs/verification-report.md",
+      "note": "Owner accepted the digital scope. Physical manufacture and electrical certification are excluded."
+    },
+    "aevral": {
+      "percent": 100,
+      "scope": "Fixed-data KSEA research program C003–C015",
+      "status": "Completed campaign",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/aevral/blob/57bd3318e31f1cd8ed872d96744ac252f4f6c55d/campaigns/015-tournament/REPORT.md",
+      "note": "96 final evaluations documented. Broader research remains active; historical assessment is not prospective confirmation."
+    },
+    "typr": {
+      "percent": 90,
+      "scope": "Revival roadmap B0–M7",
+      "status": "Estimated",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/typr/blob/a6bd9a04342247287345645be692b44f5a2a5912/docs/ROADMAP.md",
+      "note": "Seven of eight milestones verified. Equal milestone weights give 87.5%, rounded to 90%; theory and publication remain."
+    }
+  }
+}

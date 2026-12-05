@@ -7,6 +7,7 @@
     <p class="pf-kicker">{{ .section.title }}</p>
     <h4><a href="{{ printf "work/%s/" $p.slug | relURL }}">{{ $p.title }}</a></h4>
     <p>{{ $p.summary }}</p>
+    {{ partial "portfolio/progress.html" (dict "slug" $p.slug "detail" false) }}
     <ul class="pf-tags" aria-label="Technologies">{{ range $p.tags }}<li>{{ . }}</li>{{ end }}</ul>
     <a class="pf-link" href="{{ printf "work/%s/" $p.slug | relURL }}" aria-label="Explore {{ $p.title }}">Explore project <span aria-hidden="true">→</span></a>
   </div>

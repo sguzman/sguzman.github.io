@@ -34,6 +34,15 @@ for e in entries:
 assert sorted(orders)==list(range(1,7))
 assert {p.stem for p in Path("content/portfolio-preview").glob("*.md") if p.stem!="_index"}==slugs
 print("23 entries, six featured, four disciplines, exact schema and routes validated")
+progress=json.loads(Path("data/portfolio_progress.json").read_text())
+assert set(progress)=={"version","entries"} and progress["version"]==1
+assert set(progress["entries"])<=slugs
+for slug,row in progress["entries"].items():
+    assert set(row)=={"percent","scope","status","assessed","evidence","note"}
+    assert type(row["percent"]) is int and 0<=row["percent"]<=100
+    assert all(isinstance(row[k],str) and row[k].strip() for k in ("scope","status","assessed","evidence","note"))
+    assert re.fullmatch(r"https://github.com/sguzman/"+re.escape(slug)+r"/blob/[0-9a-f]{40}/[^\s]+",row["evidence"])
+    assert re.fullmatch(r"\d{4}-\d{2}-\d{2}",row["assessed"])
 if root is None:
     sys.exit(0)
 class Page(HTMLParser):
@@ -42,11 +51,13 @@ class Page(HTMLParser):
         self.hrefs=[]
         self.projects=[]
         self.ids=[]
+        self.progress=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=="a": self.hrefs.append(a.get("href",""))
         if "data-project" in a: self.projects.append(a["data-project"])
         if "id" in a: self.ids.append(a["id"])
+        if "data-progress" in a: self.progress.append(a["data-progress"])
 def read(route):
     p=Page()
     p.feed((root/route/"index.html").read_text())
@@ -62,7 +73,8 @@ for e in entries:
     assert "/projects/" in detail.hrefs
     assert "/projects/#"+e["category"] in detail.hrefs
     assert e["source"] in detail.hrefs
-    assert {"pf-approach","pf-limits","pf-evidence"}<=set(detail.ids)
+    assert {"pf-approach","pf-limits","pf-evidence","pf-completion"}<=set(detail.ids)
+    assert detail.progress==[str(progress["entries"].get(slug,{}).get("percent","unknown"))]
 assert all(s["id"] in overview.ids for s in data["sections"])
 catalog=read("projects")
 homepage=read("")
@@ -85,8 +97,9 @@ expected={ "/work/"+e["slug"]+"/":e for e in entries }
 assert len(search)==len(expected)
 assert {r["permalink"] for r in search}==set(expected)
 for row in search:
-    assert set(row)=={"title","summary","permalink","section","tags"}
+    assert set(row)=={"title","summary","permalink","section","tags","completion"}
     entry=expected[row["permalink"]]
+    assert row["completion"]==progress["entries"].get(entry["slug"])
     assert row["title"]==entry["title"] and row["summary"]==entry["summary"] and row["tags"]==entry["tags"]
 for size in (16,32):
     icon=(root/"icons"/f"favicon-{size}x{size}.png").read_bytes()
