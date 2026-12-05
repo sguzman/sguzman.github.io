@@ -1,34 +1,56 @@
 name: Build and Deploy Hugo Blog
-
 on:
   push:
-    branches:
-      - main
-
+    branches: [main]
+concurrency:
+  group: production-pages
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   build:
-    name: Build and Deploy
     runs-on: ubuntu-22.04
-
-    permissions:
-      contents: write
-
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           submodules: true
           fetch-depth: 0
-
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
+      - uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "latest"
+          hugo-version: "0.171.0"
           extended: true
-
-      - name: Build Site
+      - name: Install pinned Dart Sass
+        run: |
+          curl --fail --location --retry 3 https://github.com/sass/dart-sass/releases/download/1.97.3/dart-sass-1.97.3-linux-x64.tar.gz -o "$RUNNER_TEMP/dart-sass.tar.gz"
+          echo "049bb0a0171a776b82cbd1b0a644e43fbeafe8a67e851c077e2f0d1da6f28a86  $RUNNER_TEMP/dart-sass.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/dart-sass.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/dart-sass/sass" --version
+      - name: Validate reviewed text schema
+        run: python3 scripts/validate-portfolio-preview.py
+      - name: Build site
         run: hugo --minify
-
+      - name: Validate generated site
+        run: |
+          python3 scripts/validate-portfolio-preview.py public
+          python3 scripts/validate-portfolio-media.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.16.0"
+      - name: Browser screenshots and layout checks
+        run: bash scripts/portfolio-preview-qa.sh public preview-qa
+      - name: Upload visual evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-preview-visuals
+          path: preview-qa/
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-preview-site
+          path: public/
+          retention-days: 7
       - name: Deploy to GitHub Pages (gh-pages branch)
         uses: peaceiris/actions-gh-pages@v4
         with:
