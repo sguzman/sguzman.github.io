@@ -52,4 +52,15 @@ try {
     }
   }
   await writeFile(join(out,"viewport-report.json"),JSON.stringify(reports,null,2)+"\n");
-} finally {socket?.close();child.kill();await Promise.race([new Promise(r=>child.once("exit",r)),sleep(1000)]);await rm(profile,{recursive:true,force:true});}
+} finally {
+  socket?.close();
+  if(child.exitCode===null && child.signalCode===null){
+    const exited=new Promise(resolve=>child.once("exit",resolve));
+    child.kill();
+    await Promise.race([exited,sleep(5000)]);
+    if(child.exitCode===null && child.signalCode===null){child.kill("SIGKILL");await Promise.race([exited,sleep(2000)]);}
+  }
+  try {await rm(profile,{recursive:true,force:true,maxRetries:8,retryDelay:250});}
+  catch(error){console.warn("Temporary browser profile cleanup deferred to ephemeral runner:",error.code||error.message);}
+}
+
