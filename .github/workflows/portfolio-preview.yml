@@ -23,23 +23,12 @@ jobs:
           tar -xzf "$RUNNER_TEMP/dart-sass.tar.gz" -C "$RUNNER_TEMP"
           echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
           "$RUNNER_TEMP/dart-sass/sass" --version
+      - name: Validate reviewed text schema
+        run: python3 scripts/validate-portfolio-preview.py
       - name: Build preview
         run: hugo --minify
       - name: Validate generated preview
-        run: |
-          test -s public/portfolio-preview/index.html
-          test -s public/css/portfolio-preview.css
-          for id in software research simulation engineering; do
-            grep -Eq "id=(\"$id\"|$id)([ >])" public/portfolio-preview/index.html
-          done
-          for name in brazen rando flatfekt backster; do
-            grep -q "$name" public/portfolio-preview/index.html
-            test -s "public/portfolio-preview/$name/index.html"
-            grep -q "Technical approach" "public/portfolio-preview/$name/index.html"
-            grep -q "Source repository" "public/portfolio-preview/$name/index.html"
-          done
-          test -s public/projects/index.html
-          test -s public/index.html
+        run: python3 scripts/validate-portfolio-preview.py public
       - uses: actions/setup-node@v4
         with:
           node-version: "22.16.0"

@@ -1,42 +1,400 @@
 {
   "version": 1,
-  "mode": "existing-public-demo",
+  "mode": "reviewed-text-preview",
   "sections": [
     {
       "id": "software",
       "number": "01",
       "title": "Software engineering",
-      "description": "Systems, applications, infrastructure and developer tools.",
-      "examples": [
-        "brazen"
-      ]
+      "description": "Systems, applications, infrastructure and developer tools."
     },
     {
       "id": "research",
       "number": "02",
       "title": "Mathematics & research",
-      "description": "Mathematical experiments, numerical methods and formal reasoning.",
-      "examples": [
-        "rando"
-      ]
+      "description": "Mathematical experiments, numerical methods and formal reasoning."
     },
     {
-      "id": "simulation",
+      "id": "worlds",
       "number": "03",
       "title": "3D & simulation",
-      "description": "Computational environments, geometry and interactive simulation.",
-      "examples": [
-        "flatfekt"
-      ]
+      "description": "Computational environments, geometry and interactive simulation."
     },
     {
       "id": "engineering",
       "number": "04",
       "title": "Computational engineering",
-      "description": "Applied numerical systems and computational models.",
-      "examples": [
-        "backster"
-      ]
+      "description": "Applied numerical systems and computational models."
+    }
+  ],
+  "entries": [
+    {
+      "slug": "starbyte",
+      "title": "Starbyte",
+      "category": "software",
+      "tier": "case-study",
+      "homepage_order": 1,
+      "summary": "Experimental Rust SNES emulator with a separate emulation core, desktop interface and regression tooling.",
+      "approach": "CPU, PPU and APU modeling; frontend separation; reproducible synthetic tests.",
+      "limitation": "Broad commercial-game compatibility is not established.",
+      "tags": [
+        "Rust",
+        "Emulation",
+        "egui"
+      ],
+      "source": "https://github.com/sguzman/starbyte"
+    },
+    {
+      "slug": "vulpra",
+      "title": "Vulpra",
+      "category": "software",
+      "tier": "case-study",
+      "homepage_order": null,
+      "summary": "Linux-first Firefox-derived browser experiment focused on native builds and local workflows.",
+      "approach": "Upstream adaptation, reproducible build infrastructure and isolated QA.",
+      "limitation": "Experimental fork; security and release acceptance remain separate from successful compilation.",
+      "tags": [
+        "Firefox",
+        "Linux",
+        "Nix"
+      ],
+      "source": "https://github.com/sguzman/vulpra"
+    },
+    {
+      "slug": "chromalect",
+      "title": "Chromalect",
+      "category": "software",
+      "tier": "case-study",
+      "homepage_order": 2,
+      "summary": "Visual language encoding research that preserves original glyph geometry while adding reversible component colors.",
+      "approach": "Rust SVG pipeline, stable component identities and source-aligned validation.",
+      "limitation": "Automated geometry correspondence is not independent linguistic review or proof of improved learning.",
+      "tags": [
+        "Rust",
+        "SVG",
+        "Language computing"
+      ],
+      "source": "https://github.com/sguzman/chromalect"
+    },
+    {
+      "slug": "nix-pilot",
+      "title": "Nix Pilot",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Pinned development-environment bundles for reproducible toolchains and smoke checks.",
+      "approach": "Nix flakes, language-specific environments and separate cache checks.",
+      "limitation": "Availability of every cached dependency is not guaranteed.",
+      "tags": [
+        "Nix",
+        "Toolchains",
+        "Infrastructure"
+      ],
+      "source": "https://github.com/sguzman/nix-pilot"
+    },
+    {
+      "slug": "local-ci-testing",
+      "title": "Local CI Testing",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "An experiment in using shared CI definitions for local and hosted execution.",
+      "approach": "Nix development shells, Rust checks and bounded status reporting.",
+      "limitation": "Hosted workflow success does not establish local execution on every target.",
+      "tags": [
+        "Nix",
+        "Rust",
+        "CI"
+      ],
+      "source": "https://github.com/sguzman/local-ci-testing"
+    },
+    {
+      "slug": "typr",
+      "title": "typr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental signature-first type reasoning environment with an interactive REPL.",
+      "approach": "Parsing, type checking, facts and structural queries.",
+      "limitation": "Exploratory semantics rather than a production-stable language.",
+      "tags": [
+        "Rust",
+        "Type theory",
+        "Languages"
+      ],
+      "source": "https://github.com/sguzman/typr"
+    },
+    {
+      "slug": "jobflick",
+      "title": "Jobflick",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native job execution and result retrieval tooling.",
+      "approach": "Typed job definitions, explicit execution boundaries and durable results.",
+      "limitation": "Demonstrations should use synthetic jobs; no universal execution or recovery claim.",
+      "tags": [
+        "Desktop",
+        "Automation",
+        "Systems"
+      ],
+      "source": "https://github.com/sguzman/jobflick"
+    },
+    {
+      "slug": "lantern-leaf",
+      "title": "Lantern Leaf",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Document-reading experiment combining text navigation and synchronized speech.",
+      "approach": "Reading-session state, document presentation and audio alignment.",
+      "limitation": "Supported formats and alignment quality need current verification.",
+      "tags": [
+        "Desktop",
+        "Documents",
+        "Accessibility"
+      ],
+      "source": "https://github.com/sguzman/lantern-leaf"
+    },
+    {
+      "slug": "lemora",
+      "title": "Lemora",
+      "category": "research",
+      "tier": "case-study",
+      "homepage_order": 3,
+      "summary": "Lean 4 and Nix research workspace for formal mathematical problems and computational proof exploration.",
+      "approach": "Problem-specific formalizations, bounded searches and machine-checked lemmas.",
+      "limitation": "A compiled lemma does not establish a complete solution or accepted submission.",
+      "tags": [
+        "Lean",
+        "Nix",
+        "Formal methods"
+      ],
+      "source": "https://github.com/sguzman/lemora"
+    },
+    {
+      "slug": "zetral",
+      "title": "Zetral",
+      "category": "research",
+      "tier": "case-study",
+      "homepage_order": null,
+      "summary": "Exploratory spectral mathematics research inspired by the Hilbert–Pólya program.",
+      "approach": "Candidate operators, quantitative estimates, numerical experiments and formal lemmas.",
+      "limitation": "No proof of the Riemann hypothesis or independently established novelty is claimed.",
+      "tags": [
+        "Spectral theory",
+        "Numerical research",
+        "Lean"
+      ],
+      "source": "https://github.com/sguzman/zetral"
+    },
+    {
+      "slug": "collatz-research",
+      "title": "Collatz Research",
+      "category": "research",
+      "tier": "case-study",
+      "homepage_order": null,
+      "summary": "A computational research program investigating Collatz dynamics through bounded experiments and symbolic representations.",
+      "approach": "Explicit map conventions, reproducible comparisons and documented negative or partial results.",
+      "limitation": "Finite computational checks are not a proof of the Collatz conjecture.",
+      "tags": [
+        "Rust",
+        "Number theory",
+        "Experiments"
+      ],
+      "source": "https://github.com/sguzman/collatz-research"
+    },
+    {
+      "slug": "factral",
+      "title": "Factral",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental research into arithmetic decomposition and integer factorization.",
+      "approach": "Comparative factorization experiments and accounting of computational work.",
+      "limitation": "No reproducible general factoring speedup was established in the recorded campaigns.",
+      "tags": [
+        "Rust",
+        "Number theory",
+        "Algorithms"
+      ],
+      "source": "https://github.com/sguzman/factral"
+    },
+    {
+      "slug": "math-papers",
+      "title": "Math Papers",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "An archive and index of mathematical research manuscripts.",
+      "approach": "Versioned publications, provenance and links to research projects.",
+      "limitation": "Unreviewed preprints are not peer-reviewed results.",
+      "tags": [
+        "Mathematics",
+        "Preprints",
+        "Publishing"
+      ],
+      "source": "https://github.com/sguzman/math-papers"
+    },
+    {
+      "slug": "zetesis",
+      "title": "Zetesis",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "A registry of exploratory research questions across mathematics, computing and engineering.",
+      "approach": "Structured problem records, campaign tracking and documented dispositions.",
+      "limitation": "A recorded or concluded investigation is not necessarily a solved problem.",
+      "tags": [
+        "Research",
+        "Knowledge organization",
+        "Engineering"
+      ],
+      "source": "https://github.com/sguzman/zetesis"
+    },
+    {
+      "slug": "open-city-project",
+      "title": "Open City Project",
+      "category": "worlds",
+      "tier": "case-study",
+      "homepage_order": 4,
+      "summary": "Experimental fictional city environment built through procedural geometry and a 3D runtime.",
+      "approach": "Rust, Bevy, Lua, scene construction and simulation experiments.",
+      "limitation": "Prototype scenes do not constitute a finished game or surveyed city.",
+      "tags": [
+        "Rust",
+        "Bevy",
+        "3D"
+      ],
+      "source": "https://github.com/sguzman/open-city-project"
+    },
+    {
+      "slug": "domitra",
+      "title": "Domitra",
+      "category": "worlds",
+      "tier": "case-study",
+      "homepage_order": 5,
+      "summary": "An interactive physical-modeling and simulation experiment using Modelica.",
+      "approach": "Equation-based models, browser integration and comparison against native reference results.",
+      "limitation": "Prototype compiler integration and bounded numerical checks are not real-world model validation.",
+      "tags": [
+        "Modelica",
+        "Simulation",
+        "Numerical computing"
+      ],
+      "source": "https://github.com/sguzman/domitra"
+    },
+    {
+      "slug": "urbarium",
+      "title": "Urbarium",
+      "category": "worlds",
+      "tier": "case-study",
+      "homepage_order": null,
+      "summary": "Source-driven procedural city reconstruction and browser-based exploration.",
+      "approach": "Geographic data, Rust geometry generation and progressive scene detail.",
+      "limitation": "Approximate reconstruction; not a surveyed or fully verified city model.",
+      "tags": [
+        "Rust",
+        "GIS",
+        "3D"
+      ],
+      "source": "https://github.com/sguzman/urbarium"
+    },
+    {
+      "slug": "morphos",
+      "title": "Morphos",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "An experimental structured geometry authoring environment.",
+      "approach": "Declarative geometry, inspectable state and history.",
+      "limitation": "Archival implementation; current build and expressive scope need verification.",
+      "tags": [
+        "Geometry",
+        "3D",
+        "Authoring"
+      ],
+      "source": "https://github.com/sguzman/morphos"
+    },
+    {
+      "slug": "vesper",
+      "title": "Vesper",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "A reusable authored-story runtime for branching narratives and exploration.",
+      "approach": "Separation of story data, runtime state and save behavior.",
+      "limitation": "Current native runtime and example assets require verification before demonstration.",
+      "tags": [
+        "Narrative systems",
+        "Runtime",
+        "Interactive media"
+      ],
+      "source": "https://github.com/sguzman/vesper"
+    },
+    {
+      "slug": "math-channel",
+      "title": "Proof & Form",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Mathematical exposition and visual production experiments.",
+      "approach": "Programmatic animation, mathematical diagrams and reproducible render workflows.",
+      "limitation": "Repository render prototypes are distinct from released videos.",
+      "tags": [
+        "Rust",
+        "Mathematics",
+        "Visualization"
+      ],
+      "source": "https://github.com/sguzman/math-channel"
+    },
+    {
+      "slug": "collatz-hard",
+      "title": "Collatz Hard",
+      "category": "engineering",
+      "tier": "case-study",
+      "homepage_order": 6,
+      "summary": "Digital circuit design for computing a bounded positive-integer Collatz step.",
+      "approach": "HDL, truth-table verification, schematic and PCB design assets.",
+      "limitation": "Digital design and simulation only; no physical fabrication qualification.",
+      "tags": [
+        "Digital logic",
+        "HDL",
+        "PCB"
+      ],
+      "source": "https://github.com/sguzman/collatz-hard"
+    },
+    {
+      "slug": "aevral",
+      "title": "Aevral",
+      "category": "engineering",
+      "tier": "case-study",
+      "homepage_order": null,
+      "summary": "Forecasting research laboratory comparing models against defined targets and chronological baselines.",
+      "approach": "Reproducible evaluation, historical splits and model experiments.",
+      "limitation": "Historical backtests do not establish future forecast accuracy or trading returns.",
+      "tags": [
+        "Rust",
+        "Machine learning",
+        "Forecasting"
+      ],
+      "source": "https://github.com/sguzman/aevral"
+    },
+    {
+      "slug": "weathergraph-rs",
+      "title": "Weathergraph Rust",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust-native inference port of the Keisler graph neural weather model.",
+      "approach": "Checkpoint interchange, graph kernels, numerical parity and forecast output.",
+      "limitation": "Inference port, not original model authorship or Rust-native training.",
+      "tags": [
+        "Rust",
+        "Weather",
+        "Graph neural networks"
+      ],
+      "source": "https://github.com/sguzman/weathergraph-rs"
     }
   ]
 }

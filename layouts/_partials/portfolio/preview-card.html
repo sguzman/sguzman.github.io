@@ -1,0 +1,10 @@
+{{- $p := .project -}}
+<article class="pf-card" data-project="{{ $p.slug }}">
+  <div class="pf-card-body">
+    <p class="pf-kicker">{{ .section.title }}</p>
+    <h4><a href="{{ printf "portfolio-preview/%s/" $p.slug | relURL }}">{{ $p.title }}</a></h4>
+    <p>{{ $p.summary }}</p>
+    <ul class="pf-tags" aria-label="Technologies">{{ range $p.tags }}<li>{{ . }}</li>{{ end }}</ul>
+    <a class="pf-link" href="{{ printf "portfolio-preview/%s/" $p.slug | relURL }}" aria-label="Explore {{ $p.title }}">Explore project <span aria-hidden="true">→</span></a>
+  </div>
+</article>

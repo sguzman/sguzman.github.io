@@ -35,3 +35,5 @@
 .pf-preview .pf-section{padding:1.5rem 0}
 .pf-preview .pf-detail h2,.pf-detail h2{font-size:2.5rem;max-width:none}
 @media(max-width:600px){body:has(.pf-preview)>.float-container{position:relative;inset:auto;flex-direction:row;justify-content:flex-end;margin:.5rem 2rem 2rem;align-self:stretch}body:has(.pf-preview)>.float-container .font-switcher-panel{z-index:20} .pf-preview:not(.pf-detail)>h2{font-size:2.5rem;max-width:none}.pf-preview .pf-nav{margin:1rem 0}.pf-preview .pf-section{padding:1rem 0}}
+/* Text-first exhibits: no simulated screenshots or decorative numbered panels. */
+.pf-card-body{display:flex;flex-direction:column;height:100%;box-sizing:border-box}.pf-card-body .pf-link{margin-top:auto;align-self:flex-start}.pf-card-body h4 a{color:inherit}.pf-featured .pf-card{border-top:3px solid var(--ui-accent,#426b85)}.pf-card-body p:not(.pf-kicker){flex:1}.pf-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.pf-detail section{border-top:1px solid var(--ui-panel-border,#888);padding:1rem 0}
