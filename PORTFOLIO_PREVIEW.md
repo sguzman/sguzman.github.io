@@ -43,3 +43,6 @@ Owner approved visual design, requested removal of earlier project archive, curr
 
 ## Repository inventory retirement
 Removed the stale unreviewed raw repository listing and duplicate checked-in raw export from the current source tree. Replaced the old data route with a link to the reviewed project catalog. Removed legacy content and metadata for a repository that fails current publication gates, without naming it in public release notes. Historic Git commits and external caches are not erased; further legacy audit remains separate. Existing approved project catalog unchanged. Production CI pending.
+
+## Featured selection deferred
+Owner explicitly requested empty Coming soon sections instead of an editorial ranking. Cleared all homepage selection orders, replaced home and discipline feature lists with placeholders, preserved existing 23 searchable approved entries and their canonical detail routes. Search includes a discipline filter and scope-specific completion where assessed. No new catalog entries or featured selections authorized by this change. Preview CI pending.

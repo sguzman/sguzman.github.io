@@ -1,26 +1,19 @@
 {{- $data := hugo.Data.portfolio_preview -}}
-{{- $gallery := eq (.Get "gallery") "true" -}}
-{{- if or (ne (int $data.version) 1) (ne $data.mode "reviewed-text-preview") -}}{{ errorf "Invalid portfolio preview schema" }}{{- end -}}
+{{- if or (ne (int $data.version) 1) (ne $data.mode "reviewed-text-preview") -}}{{ errorf "Invalid portfolio schema" }}{{- end -}}
 <link rel="stylesheet" href="{{ "css/portfolio-preview.css" | relURL }}">
 <div class="pf-preview">
-  <p class="pf-kicker">SELECTED WORK / PROJECT COLLECTION</p>
+  <p class="pf-kicker">PROJECT COLLECTION</p>
   <h2>Engineering, mathematics &amp; computational worlds.</h2>
-  <p class="pf-intro">Explore projects by discipline, from systems and numerical research to simulation and applied computing.</p>
+  <p class="pf-intro">The featured collections are coming soon. The searchable catalog contains reviewed projects and their available scope-specific completion assessments.</p>
+  <a class="pf-link" href="{{ "search/" | relURL }}">Search all reviewed projects →</a>
   <nav class="pf-nav" aria-label="Portfolio disciplines">
     {{ range $data.sections }}<a href="#{{ .id }}">{{ .title }}</a>{{ end }}
   </nav>
-  {{ if not $gallery }}{{ partial "portfolio/featured.html" . }}{{ end }}
   {{ range $data.sections }}
-    {{ $section := . }}
     <section class="pf-section" id="{{ .id }}" aria-labelledby="pf-{{ .id }}">
       <div class="pf-heading"><p class="pf-kicker">{{ .number }}</p><h3 id="pf-{{ .id }}">{{ .title }}</h3><p>{{ .description }}</p></div>
-      <div class="pf-grid">
-        {{ range where $data.entries "category" $section.id }}
-          {{ partial "portfolio/preview-card.html" (dict "project" . "section" $section) }}
-        {{ end }}
-      </div>
+      <div class="pf-coming-soon" data-featured-placeholder="{{ .id }}"><p><strong>Coming soon.</strong> Featured projects will appear here after review.</p><a class="pf-link" href="{{ printf "search/?discipline=%s" .id | relURL }}">Browse this discipline →</a></div>
     </section>
   {{ end }}
-  <p class="pf-note">Projects and experiments have different levels of maturity; individual pages explain their limitations.</p>
-  <a class="pf-link" href="{{ "search/" | relURL }}">Search the project catalog →</a>
+  <p class="pf-note">Searchable inclusion is not a ranking. Completion percentages refer to explicitly named scopes, not an entire indefinite research program.</p>
 </div>

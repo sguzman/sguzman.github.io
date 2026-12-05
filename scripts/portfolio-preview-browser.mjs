@@ -29,7 +29,7 @@ try {
   const reports=[];
   const data=JSON.parse(await readFile("data/portfolio_preview.json","utf8"));
   const slugs=["home","projects","overview",...data.entries.map(e=>e.slug)];
-  const featured=new Set(data.entries.filter(e=>e.homepage_order!==null).map(e=>e.slug));
+  const featured=new Set(["collatz-hard","typr","aevral"]);
   for (const [width,height] of [[1440,1000],[390,844]]) {
     await cdp("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false});
     for(const slug of slugs) {
@@ -57,8 +57,8 @@ try {
     let ready=false;
     for(let i=0;i<100;i++){try{ready=await evaluate("location.pathname === '/search/' && document.querySelectorAll('#search-results li').length === 23");}catch{}if(ready)break;await sleep(150);}
     if(!ready)throw Error("Search catalog failed to load");
-    const result=await evaluate("(()=>{const s=document.getElementById('search-sort');s.value='completion';s.dispatchEvent(new Event('change'));const first=document.querySelector('#search-results li').textContent;const q=document.getElementById('search-input');q.value='Typr';q.dispatchEvent(new Event('input'));return {first,count:document.querySelectorAll('#search-results li').length,text:document.querySelector('#search-results li')?.textContent,overflow:document.documentElement.scrollWidth>innerWidth}})()");
-    if(!result.first.includes("100%")||result.count!==1||!result.text.includes("90%")||result.overflow)throw Error(JSON.stringify(result));
+    const result=await evaluate("(()=>{const s=document.getElementById('search-sort');s.value='completion';s.dispatchEvent(new Event('change'));const first=document.querySelector('#search-results li').textContent;const d=document.getElementById('search-discipline');d.value='engineering';d.dispatchEvent(new Event('change'));const filtered=document.querySelectorAll('#search-results li').length;d.value='';d.dispatchEvent(new Event('change'));const q=document.getElementById('search-input');q.value='Typr';q.dispatchEvent(new Event('input'));return {first,filtered,count:document.querySelectorAll('#search-results li').length,text:document.querySelector('#search-results li')?.textContent,overflow:document.documentElement.scrollWidth>innerWidth}})()");
+    if(!result.first.includes("100%")||result.filtered!==data.entries.filter(e=>e.category==="engineering").length||result.count!==1||!result.text.includes("90%")||result.overflow)throw Error(JSON.stringify(result));
     reports.push({slug:"search",requestedWidth:width,requestedHeight:height,...result});
     const shot=await cdp("Page.captureScreenshot",{format:"png",captureBeyondViewport:false,fromSurface:true});
     await writeFile(join(out,"search-"+(width===390?"mobile":"desktop")+".png"),Buffer.from(shot.data,"base64"));

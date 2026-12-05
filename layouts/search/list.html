@@ -18,6 +18,8 @@
       <label class="search-label" for="search-input">Search query</label>
       <input id="search-input" class="search-input" type="search" placeholder="Try: Rust, Lean, simulation, PCB…" autocomplete="off">
 
+      <label for="search-discipline">Discipline</label>
+      <select id="search-discipline"><option value="">All disciplines</option>{{ range hugo.Data.portfolio_preview.sections }}<option value="{{ .id }}">{{ .title }}</option>{{ end }}</select>
       <label for="search-sort">Sort projects</label>
       <select id="search-sort"><option value="relevance">Relevance</option><option value="completion">Completion (highest first)</option><option value="name">Name</option></select>
       <p id="search-status" class="search-status" role="status" aria-live="polite">Loading project catalog…</p>

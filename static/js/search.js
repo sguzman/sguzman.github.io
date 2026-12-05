@@ -3,12 +3,15 @@
   const page = document.querySelector(".search-page");
   if (!page) return;
   const input = document.getElementById("search-input");
+  const discipline = document.getElementById("search-discipline");
+  const requested = new URLSearchParams(location.search).get("discipline");
+  if ([...discipline.options].some(o => o.value === requested)) discipline.value = requested;
   const sort = document.getElementById("search-sort");
   const status = document.getElementById("search-status");
   const results = document.getElementById("search-results");
   const normalize = value => String(value || "").normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase();
   const allowed = item => item && typeof item.title === "string" && typeof item.summary === "string" &&
-    typeof item.section === "string" && Array.isArray(item.tags) && typeof item.permalink === "string" &&
+    typeof item.section === "string" && ["software","research","worlds","engineering"].includes(item.discipline) && Array.isArray(item.tags) && typeof item.permalink === "string" &&
     /^\/work\/[a-z0-9]+(?:-[a-z0-9]+)*\/$/.test(item.permalink);
   function render(items) {
     results.replaceChildren();
@@ -36,7 +39,7 @@
       if (!Array.isArray(items) || !items.every(allowed)) throw Error("Invalid catalog");
       function search() {
         const words = normalize(input.value).trim().split(/\s+/).filter(Boolean);
-        const matches = items.map(item => {
+        const matches = items.filter(item => !discipline.value || item.discipline === discipline.value).map(item => {
           const title = normalize(item.title);
           const tags = normalize(item.tags.join(" "));
           const body = normalize(item.summary + " " + item.section);
@@ -50,6 +53,7 @@
       }
       input.addEventListener("input", search);
       sort.addEventListener("change", search);
+      discipline.addEventListener("change", search);
       search();
     }).catch(() => { status.textContent = "Project catalog unavailable."; results.replaceChildren(); });
 })();
