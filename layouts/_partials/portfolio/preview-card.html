@@ -1,5 +1,8 @@
 {{- $p := .project -}}
 <article class="pf-card" data-project="{{ $p.slug }}">
+  {{ range where hugo.Data.portfolio_media.entries "slug" $p.slug }}
+    {{ with .image }}<a class="pf-card-image" href="{{ printf "portfolio-preview/%s/" $p.slug | relURL }}" tabindex="-1" aria-hidden="true"><img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async"></a>{{ end }}
+  {{ end }}
   <div class="pf-card-body">
     <p class="pf-kicker">{{ .section.title }}</p>
     <h4><a href="{{ printf "portfolio-preview/%s/" $p.slug | relURL }}">{{ $p.title }}</a></h4>

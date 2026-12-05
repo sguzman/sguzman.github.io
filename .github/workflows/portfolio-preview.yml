@@ -28,7 +28,9 @@ jobs:
       - name: Build preview
         run: hugo --minify
       - name: Validate generated preview
-        run: python3 scripts/validate-portfolio-preview.py public
+        run: |
+          python3 scripts/validate-portfolio-preview.py public
+          python3 scripts/validate-portfolio-media.py
       - uses: actions/setup-node@v4
         with:
           node-version: "22.16.0"

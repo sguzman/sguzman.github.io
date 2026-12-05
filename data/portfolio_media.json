@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "slug": "collatz-hard",
+      "revision": "8d5a40c0e652ed68110bd4beb3fbac200e90d241",
+      "path": "hardware/rev-a/refined-release/views/oblique.png",
+      "blob": "42bdc3ee54e2b2c3c713c99f6f118d4196797f44",
+      "caption": "Refined PCB design — oblique 3D render; not a fabricated board.",
+      "alt": "Rendered circuit board with electronic components.",
+      "source": "https://github.com/sguzman/collatz-hard/blob/8d5a40c0e652ed68110bd4beb3fbac200e90d241/hardware/rev-a/refined-release/views/oblique.png",
+      "notices": "https://github.com/sguzman/collatz-hard/blob/8d5a40c0e652ed68110bd4beb3fbac200e90d241/LICENSE",
+      "image": "/images/portfolio/collatz-hard.png"
+    },
+    {
+      "slug": "open-city-project",
+      "revision": "c5b91470b77eea27dedcdfe4f0973898ea89eb48",
+      "path": "spec/world/regions/R01/schematics/plan.svg",
+      "blob": "d49e198a1e0f42ffae953295dc57bd707cdcccca",
+      "caption": "Fictional coastal district planning schematic; provisional scale, not a runtime screenshot.",
+      "alt": "Plan of fictional coastal district showing shoreline, roads and parcels.",
+      "source": "https://github.com/sguzman/open-city-project/blob/c5b91470b77eea27dedcdfe4f0973898ea89eb48/spec/world/regions/R01/schematics/plan.svg",
+      "notices": "https://github.com/sguzman/open-city-project/blob/c5b91470b77eea27dedcdfe4f0973898ea89eb48/LICENSE",
+      "image": "/images/portfolio/open-city-project.svg"
+    },
+    {
+      "slug": "chromalect",
+      "revision": "a7be7995c68b9825566c90156ccee6978c3878ba",
+      "path": "palettes/mandarin-component-identity-v0.4.svg",
+      "blob": "7eb1f884cfdc0b3ed0a22702d8b8bc56970262ce",
+      "caption": "Historical v0.4 component color assignments; not current v0.6 or a glyph renderer.",
+      "alt": "Historical chart of Mandarin component identities and assigned colors.",
+      "source": "https://github.com/sguzman/chromalect/blob/a7be7995c68b9825566c90156ccee6978c3878ba/palettes/mandarin-component-identity-v0.4.svg",
+      "notices": "https://github.com/sguzman/chromalect/blob/a7be7995c68b9825566c90156ccee6978c3878ba/THIRD_PARTY_NOTICES.md",
+      "image": null
+    }
+  ]
+}
