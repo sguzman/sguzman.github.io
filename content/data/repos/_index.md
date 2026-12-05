@@ -1,7 +1,6 @@
 +++
-title = "GitHub Repos"
-description = "Search and sort public repositories"
-layout = "data-repos"
+title = "Project catalog"
+description = "Reviewed portfolio projects"
 +++
 
-Search and sort my public GitHub repositories.
+The previous repository inventory has been retired. Browse the [reviewed projects](/projects/) or [search the project catalog](/search/).

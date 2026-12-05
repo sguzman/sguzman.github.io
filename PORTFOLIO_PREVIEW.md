@@ -40,3 +40,6 @@ Owner explicitly approved deploying the validated release candidate a70e0206722f
 
 ## Owner QA follow-up
 Owner approved visual design, requested removal of earlier project archive, current GitHub avatar favicon, improved editorial selection, reviewed searchable older projects and honest completion percentages. Removed archive from Projects UI (existing legacy URLs retained pending separate publication/privacy audit); replaced site-wide full-text search with explicit 23-entry approved catalog, no repository enumeration, no page body indexing and no external search dependency. Build-time avatar snapshot from verified owner ID 6679733, served locally. No additional older projects or numerical completion claims published yet; admission and completion policy to be decided in private Folio. Production CI pending.
+
+## Repository inventory retirement
+Removed the stale unreviewed raw repository listing and duplicate checked-in raw export from the current source tree. Replaced the old data route with a link to the reviewed project catalog. Removed legacy content and metadata for a repository that fails current publication gates, without naming it in public release notes. Historic Git commits and external caches are not erased; further legacy audit remains separate. Existing approved project catalog unchanged. Production CI pending.

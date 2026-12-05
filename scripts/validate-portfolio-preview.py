@@ -91,5 +91,9 @@ for row in search:
 for size in (16,32):
     icon=(root/"icons"/f"favicon-{size}x{size}.png").read_bytes()
     assert icon.startswith(b"\x89PNG\r\n\x1a\n") and int.from_bytes(icon[16:20],"big")==size and int.from_bytes(icon[20:24],"big")==size
-print("Approved-only search index and generated avatar icon dimensions verified")
+assert not (root/"data/repos.json").exists()
+assert not Path("scripts/gh/my-public-repos.full.json").exists()
+repo_page=(root/"data/repos/index.html").read_text()
+assert "/search/" in repo_page and "/data/repos.json" not in repo_page
+print("Approved-only search index, retired raw repository inventory and generated avatar icon dimensions verified")
 print("23 detail routes, 23 forward links, 46 return/category links, 23 source links verified")

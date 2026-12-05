@@ -295,27 +295,6 @@ languages = [{ name = "Rust", percent = 100.00, color = "#dea584" }]
 pie_css = "conic-gradient(#dea584 0.00% 100.00%)"
 
 [[projects]]
-repo_url = "https://github.com/sguzman/hoardr"
-owner = "sguzman"
-repo = "hoardr"
-slug = "hoardr"
-title = "hoardr"
-description = "Repo for data, text, blogs, datasets; that i like to hoard"
-highlight = false
-primary_language = "HTML"
-commit_count = 38
-created_at = "2026-02-07T17:48:41Z"
-updated_at = "2026-03-30T00:53:41Z"
-pushed_at = "2026-03-30T00:53:38Z"
-deepwiki_url = "https://deepwiki.com/sguzman/hoardr/"
-project_page = "/projects/hoardr/"
-readme_page = "/projects/readme/hoardr/"
-readme_source = "missing"
-topics = []
-languages = [{ name = "HTML", percent = 98.30, color = "#e34c26" }, { name = "JavaScript", percent = 1.49, color = "#f1e05a" }, { name = "Shell", percent = 0.15, color = "#89e051" }, { name = "Lua", percent = 0.06, color = "#000080" }]
-pie_css = "conic-gradient(#e34c26 0.00% 98.30%, #f1e05a 98.30% 99.79%, #89e051 99.79% 99.94%, #000080 99.94% 100.00%)"
-
-[[projects]]
 repo_url = "https://github.com/sguzman/num-chrunchr"
 owner = "sguzman"
 repo = "num-chrunchr"

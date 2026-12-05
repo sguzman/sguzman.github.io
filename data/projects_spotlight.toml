@@ -199,14 +199,6 @@ docs = ""
 tags = ["rust", "internet-archive", "api-client", "archiving", "cli"]
 
 [[projects]]
-title = "hoardr"
-status = "Active"
-repo = "https://github.com/sguzman/hoardr"
-demo = ""
-docs = ""
-tags = ["datasets", "archiving", "content-collection", "personal-infrastructure", "storage"]
-
-[[projects]]
 title = "num-chrunchr"
 status = "Active"
 highlight = true
