@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "mode": "existing-public-demo",
+  "sections": [
+    {
+      "id": "software",
+      "number": "01",
+      "title": "Software engineering",
+      "description": "Systems, applications, infrastructure and developer tools.",
+      "examples": [
+        "brazen"
+      ]
+    },
+    {
+      "id": "research",
+      "number": "02",
+      "title": "Mathematics & research",
+      "description": "Mathematical experiments, numerical methods and formal reasoning.",
+      "examples": [
+        "rando"
+      ]
+    },
+    {
+      "id": "simulation",
+      "number": "03",
+      "title": "3D & simulation",
+      "description": "Computational environments, geometry and interactive simulation.",
+      "examples": [
+        "flatfekt"
+      ]
+    },
+    {
+      "id": "engineering",
+      "number": "04",
+      "title": "Computational engineering",
+      "description": "Applied numerical systems and computational models.",
+      "examples": [
+        "backster"
+      ]
+    }
+  ]
+}

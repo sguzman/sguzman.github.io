@@ -1,0 +1,37 @@
+name: Portfolio preview
+on:
+  push:
+    branches: [portfolio-renewal]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          fetch-depth: 0
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: latest
+          extended: true
+      - name: Build preview
+        run: hugo --minify
+      - name: Validate generated preview
+        run: |
+          test -s public/portfolio-preview/index.html
+          test -s public/css/portfolio-preview.css
+          for id in software research simulation engineering; do
+            grep -Eq "id=(\"$id\"|$id)([ >])" public/portfolio-preview/index.html
+          done
+          for name in brazen rando flatfekt backster; do
+            grep -q "$name" public/portfolio-preview/index.html
+          done
+          test -s public/projects/index.html
+          test -s public/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-preview-site
+          path: public/
+          retention-days: 7

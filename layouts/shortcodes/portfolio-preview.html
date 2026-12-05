@@ -1,0 +1,39 @@
+{{- $data := hugo.Data.portfolio_preview -}}
+{{- if ne (int $data.version) 1 -}}{{ errorf "Unsupported portfolio preview schema" }}{{- end -}}
+{{- if ne $data.mode "existing-public-demo" -}}{{ errorf "Preview data must be existing-public-demo" }}{{- end -}}
+<link rel="stylesheet" href="{{ "css/portfolio-preview.css" | relURL }}">
+<div class="pf-preview">
+  <p class="pf-kicker">PORTFOLIO / DESIGN PREVIEW</p>
+  <h2>Engineering, mathematics &amp; computational worlds.</h2>
+  <p class="pf-intro">Explore projects by discipline, from systems and numerical research to simulation and applied computing.</p>
+  <p class="pf-note">Layout demonstration using projects already listed on this website. This is not the final selection.</p>
+  <nav class="pf-nav" aria-label="Portfolio disciplines">
+    {{- range $data.sections }}
+      <a href="#{{ .id }}">{{ .title }}</a>
+    {{- end }}
+  </nav>
+  {{- range $data.sections }}
+    {{- $section := . }}
+    <section class="pf-section" id="{{ .id }}" aria-labelledby="pf-{{ .id }}">
+      <div class="pf-heading"><p class="pf-kicker">{{ .number }}</p><h3 id="pf-{{ .id }}">{{ .title }}</h3><p>{{ .description }}</p></div>
+      <div class="pf-grid">
+        {{- range .examples }}
+          {{- $rows := where hugo.Data.projects_spotlight.projects "title" . }}
+          {{- if ne (len $rows) 1 }}{{ errorf "Expected exactly one existing spotlight project for %s" . }}{{ end }}
+          {{- $project := index $rows 0 }}
+          <article class="pf-card">
+            <div class="pf-visual" aria-hidden="true"><span>{{ $section.number }}</span><span class="pf-visual-label">{{ $section.title }}</span></div>
+            <div class="pf-card-body">
+              <p class="pf-kicker">Existing project listing</p>
+              <h4>{{ $project.title }}</h4>
+              <p>{{ $project.ambition }}</p>
+              <ul class="pf-tags" aria-label="Technologies">{{ range first 4 $project.tags }}<li>{{ . }}</li>{{ end }}</ul>
+              <a class="pf-link" href="{{ $project.repo }}">Source repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        {{- end }}
+      </div>
+    </section>
+  {{- end }}
+  <a href="{{ "projects/" | relURL }}">Return to the existing project index</a>
+</div>
