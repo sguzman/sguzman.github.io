@@ -40,6 +40,15 @@ jobs:
           done
           test -s public/projects/index.html
           test -s public/index.html
+      - name: Browser screenshots and layout checks
+        run: bash scripts/portfolio-preview-qa.sh public preview-qa
+      - name: Upload visual evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-preview-visuals
+          path: preview-qa/
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: portfolio-preview-site
