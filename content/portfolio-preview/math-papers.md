@@ -1,6 +1,7 @@
 +++
 title = "Math Papers"
-url = "/portfolio-preview/math-papers/"
+url = "/work/math-papers/"
+aliases = ["/portfolio-preview/math-papers/"]
 draft = false
 +++
 

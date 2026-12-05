@@ -4,6 +4,12 @@ description = "Spotlight projects and deep-dive notes"
 draft = false
 +++
 
-A curated spotlight of high-quality projects. Each card provides a fast overview, and you can expand any project for deeper README and architecture notes.
+{{< portfolio-preview gallery="true" >}}
+
+<div id="legacy-projects"></div>
+
+## Earlier project archive
+
+Explore the original project listings and README notes.
 
 {{< projects-cards >}}

@@ -28,12 +28,12 @@ try {
   const evaluate=async expression=>{const r=await cdp("Runtime.evaluate",{expression,awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;};
   const reports=[];
   const data=JSON.parse(await readFile("data/portfolio_preview.json","utf8"));
-  const slugs=["overview",...data.entries.map(e=>e.slug)];
+  const slugs=["home","projects","overview",...data.entries.map(e=>e.slug)];
   const featured=new Set(data.entries.filter(e=>e.homepage_order!==null).map(e=>e.slug));
   for (const [width,height] of [[1440,1000],[390,844]]) {
     await cdp("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false});
     for(const slug of slugs) {
-      const route="/portfolio-preview/"+(slug==="overview"?"":slug+"/");
+      const route=slug==="home"?"/":slug==="projects"?"/projects/":slug==="overview"?"/portfolio-preview/":"/work/"+slug+"/";
       const nav=await cdp("Page.navigate",{url:base+route});
       if(nav.errorText)throw Error(nav.errorText);
       let ready=false;
@@ -45,7 +45,7 @@ try {
       reports.push({slug,requestedWidth:width,requestedHeight:height,...report});
       if(report.width!==width || report.height!==height || report.scrollWidth>width || !report.hasContent)throw Error(JSON.stringify(reports.at(-1)));
       console.log(width,slug,"exact viewport; no overflow");
-      if(slug==="overview" || featured.has(slug)) {
+      if(["home","projects","overview"].includes(slug) || featured.has(slug)) {
         const shot=await cdp("Page.captureScreenshot",{format:"png",captureBeyondViewport:false,fromSurface:true});
         await writeFile(join(out,slug+"-"+(width===390?"mobile":"desktop")+".png"),Buffer.from(shot.data,"base64"));
       }

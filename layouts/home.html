@@ -1,6 +1,8 @@
 {{ define "content" }}
-<div class="hero-section">
-  <div class="container home-single animate-fade-in">
+<link rel="stylesheet" href="{{ "css/portfolio-preview.css" | relURL }}">
+<div class="container pf-preview pf-home">
+<div class="hero-section pf-home-hero">
+  <div class="home-single">
     <div class="home-avatar">
       <div class="business-card-scene" data-business-card-scene>
         <button
@@ -31,6 +33,9 @@
       {{ .Content }}
     </div>
   </div>
+</div>
+{{ partial "portfolio/featured.html" . }}
+<p><a class="pf-link" href="{{ "projects/" | relURL }}">Explore all projects →</a></p>
 </div>
 <script defer src="{{ "js/business-card.js" | relURL }}"></script>
 {{ end }}

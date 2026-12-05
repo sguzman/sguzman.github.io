@@ -1,6 +1,7 @@
 +++
 title = "Factral"
-url = "/portfolio-preview/factral/"
+url = "/work/factral/"
+aliases = ["/portfolio-preview/factral/"]
 draft = false
 +++
 

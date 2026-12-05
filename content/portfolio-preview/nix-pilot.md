@@ -1,6 +1,7 @@
 +++
 title = "Nix Pilot"
-url = "/portfolio-preview/nix-pilot/"
+url = "/work/nix-pilot/"
+aliases = ["/portfolio-preview/nix-pilot/"]
 draft = false
 +++
 

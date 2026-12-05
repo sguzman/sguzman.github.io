@@ -1,0 +1,10 @@
+{{- $data := hugo.Data.portfolio_preview -}}
+<section class="pf-section pf-featured" aria-labelledby="pf-featured">
+  <div class="pf-heading"><p class="pf-kicker">Selected work</p><h2 id="pf-featured">Featured projects</h2></div>
+  <div class="pf-grid">
+    {{ range sort (where $data.entries "homepage_order" "ne" nil) "homepage_order" }}
+      {{ $section := index (where $data.sections "id" .category) 0 }}
+      {{ partial "portfolio/preview-card.html" (dict "project" . "section" $section) }}
+    {{ end }}
+  </div>
+</section>

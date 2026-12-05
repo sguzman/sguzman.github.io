@@ -1,22 +1,15 @@
 {{- $data := hugo.Data.portfolio_preview -}}
+{{- $gallery := eq (.Get "gallery") "true" -}}
 {{- if or (ne (int $data.version) 1) (ne $data.mode "reviewed-text-preview") -}}{{ errorf "Invalid portfolio preview schema" }}{{- end -}}
 <link rel="stylesheet" href="{{ "css/portfolio-preview.css" | relURL }}">
 <div class="pf-preview">
-  <p class="pf-kicker">SELECTED WORK / PORTFOLIO PREVIEW</p>
+  <p class="pf-kicker">SELECTED WORK / PROJECT COLLECTION</p>
   <h2>Engineering, mathematics &amp; computational worlds.</h2>
   <p class="pf-intro">Explore projects by discipline, from systems and numerical research to simulation and applied computing.</p>
   <nav class="pf-nav" aria-label="Portfolio disciplines">
     {{ range $data.sections }}<a href="#{{ .id }}">{{ .title }}</a>{{ end }}
   </nav>
-  <section class="pf-section pf-featured" aria-labelledby="pf-featured">
-    <div class="pf-heading"><p class="pf-kicker">Selected work</p><h3 id="pf-featured">Featured projects</h3></div>
-    <div class="pf-grid">
-      {{ range sort (where $data.entries "homepage_order" "ne" nil) "homepage_order" }}
-        {{ $section := index (where $data.sections "id" .category) 0 }}
-        {{ partial "portfolio/preview-card.html" (dict "project" . "section" $section) }}
-      {{ end }}
-    </div>
-  </section>
+  {{ if not $gallery }}{{ partial "portfolio/featured.html" . }}{{ end }}
   {{ range $data.sections }}
     {{ $section := . }}
     <section class="pf-section" id="{{ .id }}" aria-labelledby="pf-{{ .id }}">
@@ -28,6 +21,6 @@
       </div>
     </section>
   {{ end }}
-  <p class="pf-note">Text-only development preview. Projects and experiments have different levels of maturity; individual pages explain their limitations.</p>
-  <a href="{{ "projects/" | relURL }}">Return to the existing project index</a>
+  <p class="pf-note">Projects and experiments have different levels of maturity; individual pages explain their limitations.</p>
+  <a href="{{ "projects/#legacy-projects" | relURL }}">Explore the earlier project archive</a>
 </div>

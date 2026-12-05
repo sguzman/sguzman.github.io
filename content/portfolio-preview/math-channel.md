@@ -1,6 +1,7 @@
 +++
 title = "Proof & Form"
-url = "/portfolio-preview/math-channel/"
+url = "/work/math-channel/"
+aliases = ["/portfolio-preview/math-channel/"]
 draft = false
 +++
 

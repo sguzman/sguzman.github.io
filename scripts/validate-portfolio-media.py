@@ -9,7 +9,7 @@ for m in data["entries"]:
     assert re.fullmatch("[0-9a-f]{40}",m["revision"]) and re.fullmatch("[0-9a-f]{40}",m["blob"])
     base="https://github.com/sguzman/"+m["slug"]+"/blob/"+m["revision"]+"/"
     assert m["source"]==base+m["path"] and m["notices"].startswith(base)
-    html=Path("public/portfolio-preview",m["slug"],"index.html").read_text()
+    html=Path("public/work",m["slug"],"index.html").read_text()
     assert m["source"] in html and m["notices"] in html
     if m["image"]:
         assert m["image"] in html

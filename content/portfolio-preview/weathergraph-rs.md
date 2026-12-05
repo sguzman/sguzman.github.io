@@ -1,6 +1,7 @@
 +++
 title = "Weathergraph Rust"
-url = "/portfolio-preview/weathergraph-rs/"
+url = "/work/weathergraph-rs/"
+aliases = ["/portfolio-preview/weathergraph-rs/"]
 draft = false
 +++
 

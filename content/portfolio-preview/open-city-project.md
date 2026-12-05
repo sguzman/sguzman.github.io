@@ -1,6 +1,7 @@
 +++
 title = "Open City Project"
-url = "/portfolio-preview/open-city-project/"
+url = "/work/open-city-project/"
+aliases = ["/portfolio-preview/open-city-project/"]
 draft = false
 +++
 

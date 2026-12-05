@@ -1,6 +1,7 @@
 +++
 title = "Chromalect"
-url = "/portfolio-preview/chromalect/"
+url = "/work/chromalect/"
+aliases = ["/portfolio-preview/chromalect/"]
 draft = false
 +++
 

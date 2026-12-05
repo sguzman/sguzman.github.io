@@ -1,6 +1,7 @@
 +++
 title = "Collatz Hard"
-url = "/portfolio-preview/collatz-hard/"
+url = "/work/collatz-hard/"
+aliases = ["/portfolio-preview/collatz-hard/"]
 draft = false
 +++
 

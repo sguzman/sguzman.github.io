@@ -9,7 +9,7 @@
 {{- $section := index $sections 0 -}}
 <link rel="stylesheet" href="{{ "css/portfolio-preview.css" | relURL }}">
 <div class="pf-preview pf-detail">
-  <nav aria-label="Breadcrumb" class="pf-nav"><a href="{{ "portfolio-preview/" | relURL }}">Portfolio preview</a><a href="{{ printf "portfolio-preview/#%s" $section.id | relURL }}">{{ $section.title }}</a></nav>
+  <nav aria-label="Breadcrumb" class="pf-nav"><a href="{{ "projects/" | relURL }}">Projects</a><a href="{{ printf "projects/#%s" $section.id | relURL }}">{{ $section.title }}</a></nav>
   <p class="pf-kicker">{{ $section.title }} / Project exhibit</p>
   <p class="pf-intro">{{ $project.summary }}</p>
   {{ range where hugo.Data.portfolio_media.entries "slug" $id }}

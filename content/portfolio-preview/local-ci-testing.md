@@ -1,6 +1,7 @@
 +++
 title = "Local CI Testing"
-url = "/portfolio-preview/local-ci-testing/"
+url = "/work/local-ci-testing/"
+aliases = ["/portfolio-preview/local-ci-testing/"]
 draft = false
 +++
 

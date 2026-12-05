@@ -57,12 +57,25 @@ assert len(overview.projects)==29
 for e in entries:
     slug=e["slug"]
     assert overview.projects.count(slug)==(2 if e["homepage_order"] else 1)
-    assert "/portfolio-preview/"+slug+"/" in overview.hrefs
-    detail=read("portfolio-preview/"+slug)
-    assert "/portfolio-preview/" in detail.hrefs
-    assert "/portfolio-preview/#"+e["category"] in detail.hrefs
+    assert "/work/"+slug+"/" in overview.hrefs
+    detail=read("work/"+slug)
+    assert "/projects/" in detail.hrefs
+    assert "/projects/#"+e["category"] in detail.hrefs
     assert e["source"] in detail.hrefs
     assert {"pf-approach","pf-limits","pf-evidence"}<=set(detail.ids)
 assert all(s["id"] in overview.ids for s in data["sections"])
-assert (root/"projects/index.html").is_file() and (root/"index.html").is_file()
+catalog=read("projects")
+homepage=read("")
+assert set(catalog.projects)==slugs and len(catalog.projects)==23
+assert "legacy-projects" in catalog.ids
+assert all(s["id"] in catalog.ids for s in data["sections"])
+featured=[e["slug"] for e in sorted((e for e in entries if e["homepage_order"]),key=lambda e:e["homepage_order"])]
+assert homepage.projects==featured
+for slug in featured:
+    assert "/work/"+slug+"/" in homepage.hrefs
+for slug in slugs:
+    assert "/work/"+slug+"/" in catalog.hrefs
+    alias=(root/"portfolio-preview"/slug/"index.html").read_text()
+    assert "/work/"+slug+"/" in alias
+print("Homepage featured collection, canonical Projects gallery, legacy archive anchor, 23 compatibility redirects verified")
 print("23 detail routes, 23 forward links, 46 return/category links, 23 source links verified")
