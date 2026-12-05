@@ -28,6 +28,8 @@ jobs:
           "$RUNNER_TEMP/dart-sass/sass" --version
       - name: Validate reviewed text schema
         run: python3 scripts/validate-portfolio-preview.py
+      - name: Refresh GitHub avatar favicon
+        run: bash scripts/refresh-favicon.sh
       - name: Build site
         run: hugo --minify
       - name: Validate generated site

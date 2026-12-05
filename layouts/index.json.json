@@ -1,15 +1,10 @@
-{{- $pages := where .Site.RegularPages "Draft" false -}}
+{{- /* Explicit approved portfolio allowlist. Never enumerate Site.RegularPages or repositories. */ -}}
+{{- $data := hugo.Data.portfolio_preview -}}
+{{- if or (ne (int $data.version) 1) (ne $data.mode "reviewed-text-preview") -}}{{ errorf "Invalid search catalog schema" }}{{- end -}}
 {{- $searchable := slice -}}
-{{- range $pages -}}
-  {{- $searchable = $searchable | append (dict
-    "title" .Title
-    "summary" (.Summary | plainify)
-    "content" (.Plain | htmlUnescape)
-    "permalink" .RelPermalink
-    "section" .Section
-    "date" (.Date.Format "2006-01-02")
-    "tags" (.Params.tags | default (slice))
-    "categories" (.Params.categories | default (slice))
-  ) -}}
+{{- range $data.entries -}}
+  {{- $e := . -}}
+  {{- $section := index (where $data.sections "id" $e.category) 0 -}}
+  {{- $searchable = $searchable | append (dict "title" $e.title "summary" $e.summary "permalink" (printf "/work/%s/" $e.slug | relURL) "section" $section.title "tags" $e.tags) -}}
 {{- end -}}
 {{- $searchable | jsonify -}}

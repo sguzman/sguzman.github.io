@@ -16,13 +16,12 @@
       {{ .Content }}
 
       <label class="search-label" for="search-input">Search query</label>
-      <input id="search-input" class="search-input" type="search" placeholder="Try: rust, topology, introduction..." autocomplete="off">
+      <input id="search-input" class="search-input" type="search" placeholder="Try: Rust, Lean, simulation, PCB…" autocomplete="off">
 
-      <p id="search-status" class="search-status">Type at least 2 characters to search.</p>
+      <p id="search-status" class="search-status" role="status" aria-live="polite">Loading project catalog…</p>
       <ul id="search-results" class="search-results"></ul>
     </article>
   </section>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/fuse.js@7.1.0"></script>
   <script defer src="{{ "js/search.js" | relURL }}"></script>
 {{ end }}

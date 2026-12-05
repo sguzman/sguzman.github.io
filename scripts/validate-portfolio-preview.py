@@ -67,7 +67,9 @@ assert all(s["id"] in overview.ids for s in data["sections"])
 catalog=read("projects")
 homepage=read("")
 assert set(catalog.projects)==slugs and len(catalog.projects)==23
-assert "legacy-projects" in catalog.ids
+assert "legacy-projects" not in catalog.ids
+assert "/search/" in catalog.hrefs
+assert "Earlier project archive" not in (root/"projects/index.html").read_text()
 assert all(s["id"] in catalog.ids for s in data["sections"])
 featured=[e["slug"] for e in sorted((e for e in entries if e["homepage_order"]),key=lambda e:e["homepage_order"])]
 assert homepage.projects==featured
@@ -77,5 +79,17 @@ for slug in slugs:
     assert "/work/"+slug+"/" in catalog.hrefs
     alias=(root/"portfolio-preview"/slug/"index.html").read_text()
     assert "/work/"+slug+"/" in alias
-print("Homepage featured collection, canonical Projects gallery, legacy archive anchor, 23 compatibility redirects verified")
+print("Homepage featured collection, canonical Projects gallery, archive removed and search link, 23 compatibility redirects verified")
+search=json.loads((root/"index.json").read_text())
+expected={ "/work/"+e["slug"]+"/":e for e in entries }
+assert len(search)==len(expected)
+assert {r["permalink"] for r in search}==set(expected)
+for row in search:
+    assert set(row)=={"title","summary","permalink","section","tags"}
+    entry=expected[row["permalink"]]
+    assert row["title"]==entry["title"] and row["summary"]==entry["summary"] and row["tags"]==entry["tags"]
+for size in (16,32):
+    icon=(root/"icons"/f"favicon-{size}x{size}.png").read_bytes()
+    assert icon.startswith(b"\x89PNG\r\n\x1a\n") and int.from_bytes(icon[16:20],"big")==size and int.from_bytes(icon[20:24],"big")==size
+print("Approved-only search index and generated avatar icon dimensions verified")
 print("23 detail routes, 23 forward links, 46 return/category links, 23 source links verified")
