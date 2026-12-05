@@ -1,5 +1,5 @@
 {{ if not .Site.Params.hideColorSchemeToggle }}
-{{ $fontCfg := site.Data.font_selector }}
+{{ $fontCfg := hugo.Data.font_selector }}
 <div class="float-container">
   <div class="font-switcher" id="font-switcher">
     <button id="font-switcher-toggle" class="font-switcher-toggle" type="button" aria-expanded="false" aria-controls="font-switcher-panel">

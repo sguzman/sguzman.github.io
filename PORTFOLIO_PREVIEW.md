@@ -8,3 +8,5 @@ Next: verify the build, review responsive layout, then add a versioned explicit 
 
 ## Build correction
 Initial run [47537944110](https://github.com/sguzman/sguzman.github.io/actions/runs/47537944110) failed in the existing Coder theme's Sass compilation: Hugo 0.171.0 no longer has the embedded LibSass path. Add checksum-verified standalone Dart Sass. Prior production success run 26790813082 exists, but logs expired (410); no older toolchain version inferred. Corrected build pending. Main and production workflow remain unchanged; align the production build toolchain only at release review.
+
+Second run [47538559446](https://github.com/sguzman/sguzman.github.io/actions/runs/47538559446): Dart Sass download, SHA-256 and executable version passed, theme SCSS compiled with deprecation warnings. Hugo then rejected removed site.Data accessor. Reviewed all 13 existing site-level layout overrides for Data references; float.html used site.Data.font_selector. Replace it with hugo.Data.font_selector; retain taxonomy page .Data.Plural, which is a different interface. No theme rewrite or production changes. Build pending.
