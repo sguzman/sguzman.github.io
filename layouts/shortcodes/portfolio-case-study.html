@@ -1,0 +1,32 @@
+{{- $id := .Get "id" -}}
+{{- $data := hugo.Data.portfolio_preview -}}
+{{- if or (ne (int $data.version) 1) (ne $data.mode "existing-public-demo") -}}{{ errorf "Invalid preview schema" }}{{- end -}}
+{{- $section := dict -}}
+{{- $matches := 0 -}}
+{{- range $data.sections -}}
+  {{- if in .examples $id -}}{{- $section = . -}}{{- $matches = add $matches 1 -}}{{- end -}}
+{{- end -}}
+{{- if ne $matches 1 -}}{{ errorf "Project %s must occur in exactly one preview section" $id }}{{- end -}}
+{{- $rows := where hugo.Data.projects_spotlight.projects "title" $id -}}
+{{- if ne (len $rows) 1 -}}{{ errorf "Project %s is not a unique existing public listing" $id }}{{- end -}}
+{{- $project := index $rows 0 -}}
+<link rel="stylesheet" href="{{ "css/portfolio-preview.css" | relURL }}">
+<div class="pf-preview pf-detail">
+  <nav aria-label="Breadcrumb" class="pf-nav"><a href="{{ "portfolio-preview/" | relURL }}">Portfolio preview</a><a href="{{ printf "portfolio-preview/#%s" $section.id | relURL }}">{{ $section.title }}</a></nav>
+  <p class="pf-kicker">{{ $section.title }} / Project exhibit</p>
+  <p class="pf-note">Development example drawn from the existing public project listing. Not a newly verified case study.</p>
+  <section aria-labelledby="pf-purpose">
+    <h2 id="pf-purpose">Purpose</h2>
+    <p class="pf-intro">{{ $project.ambition }}</p>
+  </section>
+  <section aria-labelledby="pf-approach">
+    <h2 id="pf-approach">Technical approach</h2>
+    <ul>{{ range $project.novelty }}<li>{{ . }}</li>{{ end }}</ul>
+    <ul class="pf-tags" aria-label="Technologies">{{ range $project.tags }}<li>{{ . }}</li>{{ end }}</ul>
+  </section>
+  <section aria-labelledby="pf-evidence">
+    <h2 id="pf-evidence">Source &amp; evidence</h2>
+    <p>The repository provides source context. Current runtime behavior, measured results and media are not independently verified by this preview.</p>
+    <a class="pf-link" href="{{ $project.repo }}">Source repository <span aria-hidden="true">↗</span></a>
+  </section>
+</div>

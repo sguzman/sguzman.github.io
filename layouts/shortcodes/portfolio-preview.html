@@ -28,7 +28,7 @@
               <h4>{{ $project.title }}</h4>
               <p>{{ $project.ambition }}</p>
               <ul class="pf-tags" aria-label="Technologies">{{ range first 4 $project.tags }}<li>{{ . }}</li>{{ end }}</ul>
-              <a class="pf-link" href="{{ $project.repo }}">Source repository <span aria-hidden="true">↗</span></a>
+              <a class="pf-link" href="{{ printf "portfolio-preview/%s/" $project.title | relURL }}">Explore project <span aria-hidden="true">→</span></a>
             </div>
           </article>
         {{- end }}

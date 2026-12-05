@@ -34,6 +34,9 @@ jobs:
           done
           for name in brazen rando flatfekt backster; do
             grep -q "$name" public/portfolio-preview/index.html
+            test -s "public/portfolio-preview/$name/index.html"
+            grep -q "Technical approach" "public/portfolio-preview/$name/index.html"
+            grep -q "Source repository" "public/portfolio-preview/$name/index.html"
           done
           test -s public/projects/index.html
           test -s public/index.html
