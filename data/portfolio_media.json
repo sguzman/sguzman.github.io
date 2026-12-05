@@ -10,7 +10,10 @@
       "alt": "Rendered circuit board with electronic components.",
       "source": "https://github.com/sguzman/collatz-hard/blob/8d5a40c0e652ed68110bd4beb3fbac200e90d241/hardware/rev-a/refined-release/views/oblique.png",
       "notices": "https://github.com/sguzman/collatz-hard/blob/8d5a40c0e652ed68110bd4beb3fbac200e90d241/LICENSE",
-      "image": "/images/portfolio/collatz-hard.png"
+      "image": "/images/portfolio/collatz-hard.png",
+      "kind": "original",
+      "image_blob": "42bdc3ee54e2b2c3c713c99f6f118d4196797f44",
+      "demo": null
     },
     {
       "slug": "open-city-project",
@@ -21,7 +24,10 @@
       "alt": "Plan of fictional coastal district showing shoreline, roads and parcels.",
       "source": "https://github.com/sguzman/open-city-project/blob/c5b91470b77eea27dedcdfe4f0973898ea89eb48/spec/world/regions/R01/schematics/plan.svg",
       "notices": "https://github.com/sguzman/open-city-project/blob/c5b91470b77eea27dedcdfe4f0973898ea89eb48/LICENSE",
-      "image": "/images/portfolio/open-city-project.svg"
+      "image": "/images/portfolio/open-city-project.svg",
+      "kind": "original",
+      "image_blob": "d49e198a1e0f42ffae953295dc57bd707cdcccca",
+      "demo": null
     },
     {
       "slug": "chromalect",
@@ -32,7 +38,52 @@
       "alt": "Historical chart of Mandarin component identities and assigned colors.",
       "source": "https://github.com/sguzman/chromalect/blob/a7be7995c68b9825566c90156ccee6978c3878ba/palettes/mandarin-component-identity-v0.4.svg",
       "notices": "https://github.com/sguzman/chromalect/blob/a7be7995c68b9825566c90156ccee6978c3878ba/THIRD_PARTY_NOTICES.md",
-      "image": null
+      "image": null,
+      "kind": "source-link",
+      "image_blob": null,
+      "demo": null
+    },
+    {
+      "slug": "starbyte",
+      "revision": "9c30c09073d577d4600927b779ab607473738647",
+      "path": "crates/starbyte-core/src/testing/demo.rs",
+      "blob": "23dcf4cfe236851c98f9cd6545db288ecbfc5f0c",
+      "caption": "Source-derived expected red/cyan display diagnostic, not an emulator screenshot. No commercial ROM or compatibility claim.",
+      "alt": "Expected red and cyan checkerboard and synthetic cartridge rendering path.",
+      "demo": null,
+      "kind": "derived",
+      "source": "https://github.com/sguzman/starbyte/blob/9c30c09073d577d4600927b779ab607473738647/crates/starbyte-core/src/testing/demo.rs",
+      "notices": "https://github.com/sguzman/starbyte/blob/9c30c09073d577d4600927b779ab607473738647/crates/starbyte-core/src/testing/demo.rs",
+      "image": "/images/portfolio/starbyte-derived.svg",
+      "image_blob": "4c5fa304a00fd09f9d30353c008ab63efe09bacb"
+    },
+    {
+      "slug": "lemora",
+      "revision": "b9bba530e359e3fbef83dd7dde28b946e81f7544",
+      "path": "problems/wolfram-s-combinator/Foundation.lean",
+      "blob": "015eb43cedd324bdf9efc2ee24c1e000ffe8ace7",
+      "caption": "Source-derived S-combinator root rewrite and leaf-count relation; not a complete solution to the research problem.",
+      "alt": "S-combinator root rewrite and monotonic leaf count relation.",
+      "demo": null,
+      "kind": "derived",
+      "source": "https://github.com/sguzman/lemora/blob/b9bba530e359e3fbef83dd7dde28b946e81f7544/problems/wolfram-s-combinator/Foundation.lean",
+      "notices": "https://github.com/sguzman/lemora/blob/b9bba530e359e3fbef83dd7dde28b946e81f7544/problems/wolfram-s-combinator/Foundation.lean",
+      "image": "/images/portfolio/lemora-derived.svg",
+      "image_blob": "028887873bce0b0c92f6ad45e117959334c9835d"
+    },
+    {
+      "slug": "domitra",
+      "revision": "cebf158194741ab04c6ec8b3a26272fd2049866a",
+      "path": "models/ThermalMass.mo",
+      "blob": "59633754bbbfed69f49adea09d7a8b137b45aaa9",
+      "caption": "Analytic temperature curve from the default synthetic ThermalMass parameters. Not measured data or a new OpenModelica execution.",
+      "alt": "Temperature rising from 40 degrees Celsius toward 45 degrees over sixty minutes.",
+      "demo": "https://sguzman.github.io/domitra/",
+      "kind": "derived",
+      "source": "https://github.com/sguzman/domitra/blob/cebf158194741ab04c6ec8b3a26272fd2049866a/models/ThermalMass.mo",
+      "notices": "https://github.com/sguzman/domitra/blob/cebf158194741ab04c6ec8b3a26272fd2049866a/models/ThermalMass.mo",
+      "image": "/images/portfolio/domitra-derived.svg",
+      "image_blob": "1263aec39a12557afc20ba79007371bb89ae2858"
     }
   ]
 }

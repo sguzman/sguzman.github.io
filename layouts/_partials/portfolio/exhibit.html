@@ -1,5 +1,5 @@
 {{- $m := . -}}
 <figure class="pf-exhibit">
   {{ with $m.image }}<a href="{{ . | relURL }}"><img src="{{ . | relURL }}" alt="{{ $m.alt }}" loading="lazy" decoding="async"></a>{{ end }}
-  <figcaption>{{ $m.caption }} <a href="{{ $m.source }}">Original exhibit</a> · <a href="{{ $m.notices }}">Source license / notices</a>{{ with $m.image }} · <a href="{{ printf "/images/portfolio/%s.LICENSE.txt" $m.slug | relURL }}">Local license copy</a>{{ end }}</figcaption>
+  <figcaption>{{ $m.caption }} <a href="{{ $m.source }}">Source {{ if eq $m.kind "derived" }}definition{{ else }}exhibit{{ end }}</a>{{ if ne $m.kind "derived" }} · <a href="{{ $m.notices }}">Source license / notices</a>{{ end }}{{ if eq $m.kind "original" }} · <a href="{{ printf "/images/portfolio/%s.LICENSE.txt" $m.slug | relURL }}">Local license copy</a>{{ end }}{{ with $m.demo }} · <a class="pf-link" href="{{ . }}">Explore interactive laboratory ↗</a>{{ end }}</figcaption>
 </figure>
