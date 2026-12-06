@@ -152,6 +152,30 @@
       "assessed": "2026-12-05",
       "evidence": "https://github.com/sguzman/firefox-tts/blob/a2191d234616912c9b14da700691eb333c770028/progress.json",
       "note": "94/100 weighted points; final writing-block and real-browser acceptance open."
+    },
+    "bw-password-dedup": {
+      "percent": 100,
+      "scope": "Approved synthetic-tested v0.1.0 CLI release",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/bw-password-dedup/blob/9c28dffd6108fc5c0193b3be295cdd6ce50ff54b/ROADMAP.md",
+      "note": "Scoped release closure; real vault migration and exhaustive security acceptance excluded."
+    },
+    "factral": {
+      "percent": 100,
+      "scope": "Bounded experimental research program C00–C09",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/factral/blob/7ed4b34a1b8d3d6600efdf106078f3e6e4ec2d3e/STATE.md",
+      "note": "All ten campaigns closed; negative result preserved. Not a complete general factorization tool."
+    },
+    "vesper": {
+      "percent": 54,
+      "scope": "Optional narrative-adventure expansion",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/vesper/blob/e3c15ba81769ece92c66dc20812ecb01519e627e/docs/narrative-adventure-roadmap.json",
+      "note": "54/100 weighted expansion points; original visual novel MVP tracked separately."
     }
   }
 }
