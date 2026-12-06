@@ -88,6 +88,70 @@
       "assessed": "2026-12-05",
       "evidence": "https://github.com/sguzman/simurom/blob/7eceeb9d39767a3e04d80c845d935aa49b48a6b5/docs/roadmaps/README.md",
       "note": "252/252 checked items across all 14 axes; not independent runtime acceptance or completion of game content."
+    },
+    "cinegraph": {
+      "percent": 100,
+      "scope": "Documented milestones 1–5",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/cinegraph/blob/8262abd31193385a03af486086ac82e1aa0b918f/docs/roadmap.md",
+      "note": "Five documented milestones complete; future export scope excluded; no fresh dataset imports."
+    },
+    "glyphflick": {
+      "percent": 100,
+      "scope": "Accepted v1.0.0 glyph-picker MVP",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/glyphflick/blob/9b041676afcb626b11311ffc52c162678f401fbc/README.md",
+      "note": "Documented owner-accepted native MVP; no fresh performance measurement."
+    },
+    "lexiva": {
+      "percent": 69,
+      "scope": "Weighted dictionary-reader roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/lexiva/blob/c473abac01690175c53522a4c4131e89e7c5e188/docs/ROADMAP.md",
+      "note": "69/100 weighted points; native interaction and release acceptance remain."
+    },
+    "posthorn": {
+      "percent": 92,
+      "scope": "Mako parity MVP only",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/posthorn/blob/655a170c2775e6c380def0891e78284866342f29/docs/progress.json",
+      "note": "Mean of 24 MVP tasks 92.42%; post-MVP tasks excluded. Native acceptance remains."
+    },
+    "sceneology": {
+      "percent": 100,
+      "scope": "Bounded public scene migration MVP",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/sceneology/blob/11ad8b4d64ee97be8625a1af65fc7bb9f36ecd8c/docs/roadmap.json",
+      "note": "100/100 weighted points; no blanket gallery approval."
+    },
+    "trievium": {
+      "percent": 100,
+      "scope": "Original copy-picker MVP",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/trievium/blob/e3058c063ba8c7b2591bb88e35e6aace4bce55cb/ROADMAP.md",
+      "note": "Original MVP accepted; command-tree expansion separately 35%."
+    },
+    "typefinch": {
+      "percent": 91,
+      "scope": "Overall acceptance roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/typefinch/blob/5329a91a992b3e8cbc687d33e541476c203126d9/docs/progress.json",
+      "note": "41-task mean 91.07%; native hardware and release acceptance open."
+    },
+    "firefox-tts": {
+      "percent": 94,
+      "scope": "Offline Firefox Piper TTS weighted roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/firefox-tts/blob/a2191d234616912c9b14da700691eb333c770028/progress.json",
+      "note": "94/100 weighted points; final writing-block and real-browser acceptance open."
     }
   }
 }
