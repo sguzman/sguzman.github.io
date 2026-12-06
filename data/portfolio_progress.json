@@ -208,6 +208,22 @@
       "assessed": "2026-12-05",
       "evidence": "https://github.com/sguzman/common-lisp-software-philosophy/blob/bb5c2532ee458bc9bfd89725afb8feb9537b9ab9/STATE.md",
       "note": "Documented scope closure and Linux CI; application adoption separate."
+    },
+    "passflick": {
+      "percent": 40,
+      "scope": "Vaultwarden projection weighted acceptance roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/passflick/blob/eebcd4c56077940fd5befcd2b1d4382e16cbe17a/ROADMAP.md",
+      "note": "Latest dated verified checkpoint: 40/100. Default cutover and host security acceptance remain open."
+    },
+    "winr": {
+      "percent": 95,
+      "scope": "Initial desktop automation roadmap checklist",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/winr/blob/5f6989d1ba609b5ed5f7f11aac3e4317215516d5/docs/roadmap.md",
+      "note": "35/37 items checked, rounded. Advanced roadmap tracked separately; checklist coverage, not independent runtime proof."
     }
   }
 }
