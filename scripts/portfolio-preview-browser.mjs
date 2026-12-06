@@ -55,7 +55,7 @@ try {
     await cdp("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false});
     await cdp("Page.navigate",{url:base+"/search/"});
     let ready=false;
-    for(let i=0;i<100;i++){try{ready=await evaluate("location.pathname === '/search/' && document.querySelectorAll('#search-results li').length === 23");}catch{}if(ready)break;await sleep(150);}
+    for(let i=0;i<100;i++){try{ready=await evaluate("location.pathname === '/search/' && document.querySelectorAll('#search-results li').length === "+data.entries.length);}catch{}if(ready)break;await sleep(150);}
     if(!ready)throw Error("Search catalog failed to load");
     const result=await evaluate("(()=>{const s=document.getElementById('search-sort');s.value='completion';s.dispatchEvent(new Event('change'));const first=document.querySelector('#search-results li').textContent;const d=document.getElementById('search-discipline');d.value='engineering';d.dispatchEvent(new Event('change'));const filtered=document.querySelectorAll('#search-results li').length;d.value='';d.dispatchEvent(new Event('change'));const q=document.getElementById('search-input');q.value='Typr';q.dispatchEvent(new Event('input'));return {first,filtered,count:document.querySelectorAll('#search-results li').length,text:document.querySelector('#search-results li')?.textContent,overflow:document.documentElement.scrollWidth>innerWidth}})()");
     if(!result.first.includes("100%")||result.filtered!==data.entries.filter(e=>e.category==="engineering").length||result.count!==1||!result.text.includes("90%")||result.overflow)throw Error(JSON.stringify(result));

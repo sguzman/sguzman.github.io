@@ -395,6 +395,324 @@
         "Graph neural networks"
       ],
       "source": "https://github.com/sguzman/weathergraph-rs"
+    },
+    {
+      "slug": "ferrua",
+      "title": "Ferrua",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental Lua-compatible compiler and virtual machine workspace.",
+      "approach": "CLI plus experimental owned Lua 5.4 compiler/VM, bounded collector and library surfaces.",
+      "limitation": "Default engine upstream; owned engine partial, not full Lua compatibility.",
+      "tags": [
+        "Rust",
+        "Lua",
+        "Compilers"
+      ],
+      "source": "https://github.com/sguzman/ferrua"
+    },
+    {
+      "slug": "mathematica-mcp",
+      "title": "Mathematica MCP",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "MCP interface to Mathematica kernels for symbolic and numerical computation.",
+      "approach": "Documented stable Linux MVP, real WSTP kernels, stdio/HTTP MCP, native library and isolated sessions; explicit acceptance evidence.",
+      "limitation": "README reports tests; no rerun; unauthenticated LAN endpoint is not a hardened internet service.",
+      "tags": [
+        "Mathematica",
+        "MCP",
+        "WSTP"
+      ],
+      "source": "https://github.com/sguzman/mathematica-mcp"
+    },
+    {
+      "slug": "vessel",
+      "title": "Vessel",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust orchestration tool for maintaining media-derived research text.",
+      "approach": "Rust control plane with idempotent reconciliation, source provenance, validation, SQLite state and specialized external machinery.",
+      "limitation": "Credit external downloader/ASR; use synthetic public exhibit only, not personal corpus.",
+      "tags": [
+        "Rust",
+        "Provenance",
+        "Media"
+      ],
+      "source": "https://github.com/sguzman/vessel"
+    },
+    {
+      "slug": "fathrs",
+      "title": "Fathrs",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Declarative Linux filesystem deployment utility.",
+      "approach": "Deliberately narrow declarative filesystem deployment, preflight, dry-run, drift probe, safe unlink and versioning contract.",
+      "limitation": "Linux scope; release and isolated tests described, not rerun.",
+      "tags": [
+        "Rust",
+        "Filesystem",
+        "Linux"
+      ],
+      "source": "https://github.com/sguzman/fathrs"
+    },
+    {
+      "slug": "mnist-from-scratch",
+      "title": "MNIST from Scratch",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Educational machine-learning laboratory implementing digit classifiers in Rust.",
+      "approach": "Rust IDX pipeline, perceptron, softmax, manual backprop MLP and activation visualization.",
+      "limitation": "Educational scope, no unverified accuracy or speed claim.",
+      "tags": [
+        "Rust",
+        "Machine learning",
+        "MNIST"
+      ],
+      "source": "https://github.com/sguzman/mnist-from-scratch"
+    },
+    {
+      "slug": "stratlas",
+      "title": "Stratlas",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Geographic data exploration and statistical mapping application.",
+      "approach": "Rust/WASM geographic predicates and statistical joins, MapLibre UI, visible-region requests, genuine geographic layers and explicit data limitations.",
+      "limitation": "Coverage bounded; credit external data and renderer; demo not opened in this batch.",
+      "tags": [
+        "Rust",
+        "WASM",
+        "GIS"
+      ],
+      "source": "https://github.com/sguzman/stratlas"
+    },
+    {
+      "slug": "retivus",
+      "title": "Retivus",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native learning application with separate provider content and learner state.",
+      "approach": "Native learning application separates provider content and learner state, pinned Anki backend, official desktop round-trip and weighted roadmap reporting 89% verified.",
+      "limitation": "Current roadmap needs inspection; default build is read-only preview; local v1 not AnkiWeb sync.",
+      "tags": [
+        "Learning",
+        "Anki",
+        "Desktop"
+      ],
+      "source": "https://github.com/sguzman/retivus"
+    },
+    {
+      "slug": "ephemeris",
+      "title": "Ephemeris",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Programmable calendar and local scheduling application.",
+      "approach": "Canonical SQLite event model, programmable calendar views, recurrence, iCalendar interchange and local scheduling.",
+      "limitation": "Supported RFC5545 subset, no personal calendar data in exhibits.",
+      "tags": [
+        "Calendar",
+        "SQLite",
+        "Scheduling"
+      ],
+      "source": "https://github.com/sguzman/ephemeris"
+    },
+    {
+      "slug": "edge-tts",
+      "title": "Edge TTS",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Browser read-aloud extension with synchronized text highlighting.",
+      "approach": "Synchronized browser read-aloud with word-boundary mapping, batching, independent tab sessions and multiple native/online backends.",
+      "limitation": "External speech service and platform terms; own reader implementation not speech models.",
+      "tags": [
+        "Browser extension",
+        "TTS",
+        "Accessibility"
+      ],
+      "source": "https://github.com/sguzman/edge-tts"
+    },
+    {
+      "slug": "rando",
+      "title": "Rando",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust statistical analysis and modeling toolkit.",
+      "approach": "Broad typed Rust statistics toolkit, fitting, goodness-of-fit, rolling-window analysis, model utilities.",
+      "limitation": "Research library with hard-coded demo; verify statistical calibration before broad correctness claim.",
+      "tags": [
+        "Rust",
+        "Statistics"
+      ],
+      "source": "https://github.com/sguzman/rando"
+    },
+    {
+      "slug": "num-chrunchr",
+      "title": "Num-Chrunchr",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Research toolkit for analyzing very large integers with bounded resources.",
+      "approach": "Out-of-core integer arithmetic, resumable small factor peeling, representation switching, near-power analysis.",
+      "limitation": "Not arbitrary giant-number factorization or demonstrated general compression.",
+      "tags": [
+        "Rust",
+        "Arithmetic",
+        "Factorization"
+      ],
+      "source": "https://github.com/sguzman/num-chrunchr"
+    },
+    {
+      "slug": "simurom",
+      "title": "Simurom",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "TOML-driven two-dimensional scene engine and simulation workspace.",
+      "approach": "TOML-first 2D scene engine, Bevy runtime, headless tracing, schema/tool boundaries.",
+      "limitation": "Historic experiment, no new runtime replay.",
+      "tags": [
+        "Rust",
+        "Bevy",
+        "Simulation"
+      ],
+      "source": "https://github.com/sguzman/simurom"
+    },
+    {
+      "slug": "viewwitness",
+      "title": "ViewWitness",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Structured observation and verification toolkit for GUI applications.",
+      "approach": "Structured GUI observations distinguish semantic, paint, clipping, authored and raster evidence; stable diff/provenance architecture.",
+      "limitation": "Scope Rust/egui; no general cross-framework coverage or arbitrary visual inference.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Verification"
+      ],
+      "source": "https://github.com/sguzman/viewwitness"
+    },
+    {
+      "slug": "pelagos",
+      "title": "Pelagos",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental Rust media server pursuing Jellyfin client compatibility.",
+      "approach": "Rust media service, typed API, indexed metadata, scoped sessions, synthetic HLS VOD tests.",
+      "limitation": "Pre-alpha; explicitly not yet unchanged-client Jellyfin compatible.",
+      "tags": [
+        "Rust",
+        "Media server",
+        "HLS"
+      ],
+      "source": "https://github.com/sguzman/pelagos"
+    },
+    {
+      "slug": "caliberate",
+      "title": "Caliberate",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native Rust ebook management platform.",
+      "approach": "SQLite metadata, ingest, asset storage, OPDS and desktop shell.",
+      "limitation": "Format conversion and full Calibre parity remain incomplete.",
+      "tags": [
+        "Rust",
+        "Ebooks",
+        "SQLite"
+      ],
+      "source": "https://github.com/sguzman/caliberate"
+    },
+    {
+      "slug": "atmos",
+      "title": "Atmos",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Configurable Bevy physics playground.",
+      "approach": "TOML scene definitions, mesh caching, physics and interaction systems.",
+      "limitation": "Experimental engine; no independent runtime validation.",
+      "tags": [
+        "Rust",
+        "Bevy",
+        "Physics"
+      ],
+      "source": "https://github.com/sguzman/atmos"
+    },
+    {
+      "slug": "pokesay",
+      "title": "Pokesay",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Terminal speech-bubble utility with bundled sprite support.",
+      "approach": "Rust CLI with text wrapping, random selection and embedded assets.",
+      "limitation": "Third-party sprite assets are credited upstream; redistribution rights not independently reviewed.",
+      "tags": [
+        "Rust",
+        "CLI"
+      ],
+      "source": "https://github.com/sguzman/pokesay"
+    },
+    {
+      "slug": "epubr",
+      "title": "Epubr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Command-line indexer for large EPUB collections.",
+      "approach": "Parallel scanning, JSON catalog, metadata and content hashes.",
+      "limitation": "Chapter extraction and additional storage backends remain planned.",
+      "tags": [
+        "Rust",
+        "EPUB",
+        "CLI"
+      ],
+      "source": "https://github.com/sguzman/epubr"
+    },
+    {
+      "slug": "slurp",
+      "title": "Slurp",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Batch JSON insertion utility for SurrealDB.",
+      "approach": "Parallel HTTP batches, dry-run and configurable logging.",
+      "limitation": "Assumes an unauthenticated endpoint; runtime server compatibility not independently tested.",
+      "tags": [
+        "Rust",
+        "SurrealDB",
+        "CLI"
+      ],
+      "source": "https://github.com/sguzman/slurp"
+    },
+    {
+      "slug": "music-gallery",
+      "title": "Music Gallery",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Searchable library interface for MIDI arrangements.",
+      "approach": "Synchronized playback, track mixing, source tempo maps and export.",
+      "limitation": "Some provenance records remain pending; no claim of clearance for all arrangements.",
+      "tags": [
+        "MIDI",
+        "Web",
+        "Music"
+      ],
+      "source": "https://github.com/sguzman/music-gallery"
     }
   ]
 }

@@ -14,7 +14,7 @@ for section in data["sections"]:
     assert all(isinstance(v,str) and v.strip() for v in section.values())
 keys={"slug","title","category","tier","homepage_order","summary","approach","limitation","tags","source"}
 entries=data["entries"]
-assert len(entries)==23
+assert len(entries)==43
 slugs=set()
 orders=[]
 for e in entries:
@@ -33,7 +33,7 @@ for e in entries:
         orders.append(e["homepage_order"])
 assert not orders, "Featured selection intentionally deferred"
 assert {p.stem for p in Path("content/portfolio-preview").glob("*.md") if p.stem!="_index"}==slugs
-print("23 entries, no selected features, four disciplines, exact schema and routes validated")
+print("43 entries, no selected features, four disciplines, exact schema and routes validated")
 progress=json.loads(Path("data/portfolio_progress.json").read_text())
 assert set(progress)=={"version","entries"} and progress["version"]==1
 assert set(progress["entries"])<=slugs
@@ -94,7 +94,7 @@ for slug in featured:
 for slug in slugs:
     alias=(root/"portfolio-preview"/slug/"index.html").read_text()
     assert "/work/"+slug+"/" in alias
-print("Homepage and discipline Coming soon placeholders, archive removed and search link, 23 compatibility redirects verified")
+print("Homepage and discipline Coming soon placeholders, archive removed and search link, 43 compatibility redirects verified")
 search=json.loads((root/"index.json").read_text())
 expected={ "/work/"+e["slug"]+"/":e for e in entries }
 assert len(search)==len(expected)
@@ -114,4 +114,4 @@ assert not Path("scripts/gh/my-public-repos.full.json").exists()
 repo_page=(root/"data/repos/index.html").read_text()
 assert "/search/" in repo_page and "/data/repos.json" not in repo_page
 print("Approved-only search index, retired raw repository inventory and generated avatar icon dimensions verified")
-print("23 searchable detail routes, 46 return/category links, 23 source links verified")
+print("43 searchable detail routes, 86 return/category links, 43 source links verified")

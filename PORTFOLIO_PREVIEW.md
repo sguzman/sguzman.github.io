@@ -46,3 +46,6 @@ Removed the stale unreviewed raw repository listing and duplicate checked-in raw
 
 ## Featured selection deferred
 Owner explicitly requested empty Coming soon sections instead of an editorial ranking. Cleared all homepage selection orders, replaced home and discipline feature lists with placeholders, preserved existing 23 searchable approved entries and their canonical detail routes. Search includes a discipline filter and scope-specific completion where assessed. No new catalog entries or featured selections authorized by this change. Preview CI pending.
+
+## Search catalog expansion 01
+Adds 20 public-source-reviewed text entries (43 total), no featured orders, no new media, no new completion percentages. Preview only; deployment subject to checks. Existing 23 entries preserved.
