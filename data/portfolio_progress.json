@@ -224,6 +224,38 @@
       "assessed": "2026-12-06",
       "evidence": "https://github.com/sguzman/winr/blob/5f6989d1ba609b5ed5f7f11aac3e4317215516d5/docs/roadmap.md",
       "note": "35/37 items checked, rounded. Advanced roadmap tracked separately; checklist coverage, not independent runtime proof."
+    },
+    "ferrua": {
+      "percent": 98,
+      "scope": "Documented M0–M2 atomic acceptance roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/ferrua/blob/739971fe8ee0b302fc078c9c1e26e022a6f779b8/docs/progress.json",
+      "note": "211-task mean 98.417%; not Lua compatibility or stable release readiness."
+    },
+    "chromalect": {
+      "percent": 76,
+      "scope": "Documented research roadmap checklist",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/chromalect/blob/a7be7995c68b9825566c90156ccee6978c3878ba/docs/roadmap.md",
+      "note": "51/67 checked, rounded. Not scientific acceptance, human learning efficacy or independent glyph approval."
+    },
+    "jobflick": {
+      "percent": 100,
+      "scope": "Owner-accepted v2.0.0 desktop behavior scope",
+      "status": "Completed scope",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/jobflick/blob/957a8b7f9d2bbdf7b8b4f346127c040127b8fad5/docs/RELEASE-v2.0.0.md",
+      "note": "Owner accepted scoped behavior; two live tests deferred, release publication not verified."
+    },
+    "weathergraph-rs": {
+      "percent": 100,
+      "scope": "Documented local V1 inference implementation milestones",
+      "status": "Implementation coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/weathergraph-rs/blob/d01baafb98e56db4307e96927e2c4b1ef8ebd986/README.md",
+      "note": "8/8 documented milestones implemented; no fresh parity or release acceptance run. Training and realtime ingestion excluded."
     }
   }
 }
