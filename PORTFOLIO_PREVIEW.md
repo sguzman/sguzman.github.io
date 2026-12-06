@@ -55,3 +55,6 @@ Adds 20 reviewed text-only entries (63 total), no new media or featured orders. 
 
 ## Search catalog expansion 03
 Adds 20 reviewed text-only entries (83 total); preserves prior entries, no new media or featured selection. Preview only.
+
+## Search catalog expansion 03 — final tranche
+Adds the remaining 28 previously eligible entries, 111 total. Text only, no featured selection. Completion evidence integrated separately; preview only until CI passes.

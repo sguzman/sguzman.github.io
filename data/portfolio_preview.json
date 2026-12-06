@@ -1351,6 +1351,453 @@
         "Database"
       ],
       "source": "https://github.com/sguzman/pulsewire"
+    },
+    {
+      "slug": "intimatr",
+      "title": "Intimatr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Offline single-player game memory research toolkit.",
+      "approach": "Rust Windows DLL with shared analysis interfaces and experimental Wine compatibility.",
+      "limitation": "Original Windows milestones implemented; Wine expansion and live gameplay acceptance remain incomplete.",
+      "tags": [
+        "Rust",
+        "Windows",
+        "Wine"
+      ],
+      "source": "https://github.com/sguzman/intimatr"
+    },
+    {
+      "slug": "winr",
+      "title": "Winr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Windows desktop automation toolkit.",
+      "approach": "Native Rust command-line and MCP interfaces for Windows UI observation and interaction.",
+      "limitation": "Advanced backend roadmap and overall parity remain open.",
+      "tags": [
+        "Rust",
+        "Windows",
+        "MCP"
+      ],
+      "source": "https://github.com/sguzman/winr"
+    },
+    {
+      "slug": "profit-rat",
+      "title": "Profit Rat",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Fake-money prediction-market simulator for Discord.",
+      "approach": "Isolated paper economies, market mechanisms and SQLite persistence.",
+      "limitation": "No real-money trading or independent operational acceptance claim.",
+      "tags": [
+        "Rust",
+        "Discord",
+        "Simulation"
+      ],
+      "source": "https://github.com/sguzman/profit-rat"
+    },
+    {
+      "slug": "browsr",
+      "title": "Browsr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local browser-observation bridge.",
+      "approach": "HTTP and WebSocket service for cooperating browser extensions.",
+      "limitation": "Authentication and client compatibility boundaries require validation.",
+      "tags": [
+        "Rust",
+        "Browser",
+        "HTTP"
+      ],
+      "source": "https://github.com/sguzman/browsr"
+    },
+    {
+      "slug": "http-cache",
+      "title": "HTTP Cache",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Asynchronous HTTP forward proxy and cache.",
+      "approach": "Tokio and Hyper transport, CONNECT tunneling and SQLite-backed caching.",
+      "limitation": "Full HTTP cache semantics, connection pooling and metrics remain incomplete.",
+      "tags": [
+        "Rust",
+        "HTTP",
+        "SQLite"
+      ],
+      "source": "https://github.com/sguzman/http-cache"
+    },
+    {
+      "slug": "cite-otter",
+      "title": "Cite-Otter",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust migration of the AnyStyle bibliographic reference parser.",
+      "approach": "Parser, finder and training workflow development with upstream parity goals.",
+      "limitation": "Full reference compatibility and release acceptance not established.",
+      "tags": [
+        "Rust",
+        "Bibliography",
+        "Parsing"
+      ],
+      "source": "https://github.com/sguzman/cite-otter"
+    },
+    {
+      "slug": "piperd",
+      "title": "Piperd",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust text-to-speech library using Piper models.",
+      "approach": "Local synthesis with optional word-level alignment.",
+      "limitation": "Exact alignment depends on model duration outputs.",
+      "tags": [
+        "Rust",
+        "TTS",
+        "Piper"
+      ],
+      "source": "https://github.com/sguzman/piperd"
+    },
+    {
+      "slug": "lang-reactor",
+      "title": "Language Reactor",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Immersive reading and vocabulary-learning prototype.",
+      "approach": "Browser-based reading, dictionary interaction and local vocabulary state.",
+      "limitation": "Broad learning analytics and format support remain unfinished.",
+      "tags": [
+        "TypeScript",
+        "Reading",
+        "Language"
+      ],
+      "source": "https://github.com/sguzman/lang-reactor"
+    },
+    {
+      "slug": "interactive-demos",
+      "title": "Interactive Demos",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Public gallery of small interactive browser experiments.",
+      "approach": "Static web visualizations and inspectable procedural geometry.",
+      "limitation": "Educational reconstructions are not manufacturing-grade models.",
+      "tags": [
+        "3D",
+        "Visualization",
+        "Web"
+      ],
+      "source": "https://github.com/sguzman/interactive-demos"
+    },
+    {
+      "slug": "viewwright",
+      "title": "ViewWright",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Toolkit-independent declarative UI authoring system.",
+      "approach": "Semantic blueprints, demo projections and exact comparison with observed interfaces.",
+      "limitation": "Full responsive exploration harness remains outstanding.",
+      "tags": [
+        "Rust",
+        "GUI",
+        "Design"
+      ],
+      "source": "https://github.com/sguzman/viewwright"
+    },
+    {
+      "slug": "allodium",
+      "title": "Allodium",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Filesystem-authoritative project-state system.",
+      "approach": "Plain-file project model and GitHub projection adapter.",
+      "limitation": "Broader forge projections and collaboration acceptance remain open.",
+      "tags": [
+        "Rust",
+        "Git",
+        "Project tools"
+      ],
+      "source": "https://github.com/sguzman/allodium"
+    },
+    {
+      "slug": "sociarium",
+      "title": "Sociarium",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Research atlas for authorized personal-data portability.",
+      "approach": "Evidence-aware platform surface dossiers and access-method comparisons.",
+      "limitation": "Adapter implementation is frozen pending research decisions.",
+      "tags": [
+        "Research",
+        "Data portability"
+      ],
+      "source": "https://github.com/sguzman/sociarium"
+    },
+    {
+      "slug": "chatarium",
+      "title": "Chatarium",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local-first AI conversation workstation.",
+      "approach": "Native egui workspace, durable event journal and searchable history.",
+      "limitation": "Authenticated provider validation is paused; hosted history synchronization is not production-ready.",
+      "tags": [
+        "Rust",
+        "egui",
+        "AI"
+      ],
+      "source": "https://github.com/sguzman/chatarium"
+    },
+    {
+      "slug": "lexwright",
+      "title": "Lexwright",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Ephemeral keyboard-first scratchpad.",
+      "approach": "Native text entry and programmable expansion with clipboard delivery.",
+      "limitation": "Other compositor behavior and overall release acceptance not established.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Wayland"
+      ],
+      "source": "https://github.com/sguzman/lexwright"
+    },
+    {
+      "slug": "ludographium",
+      "title": "Ludographium",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Provenance-first console game metadata catalogue.",
+      "approach": "Source-pinned text records, normalized indexes and optional offline lookup.",
+      "limitation": "Source-specific coverage is not exhaustive; no game binaries included.",
+      "tags": [
+        "Metadata",
+        "Games",
+        "Provenance"
+      ],
+      "source": "https://github.com/sguzman/ludographium"
+    },
+    {
+      "slug": "otpick",
+      "title": "OTPick",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native one-shot TOTP authenticator picker.",
+      "approach": "Local encrypted vault and keyboard-driven account selection.",
+      "limitation": "Accepted v1 MVP is not an independent security certification.",
+      "tags": [
+        "Rust",
+        "TOTP",
+        "Security"
+      ],
+      "source": "https://github.com/sguzman/otpick"
+    },
+    {
+      "slug": "caskel",
+      "title": "Caskel",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Linux-first Rust container-runtime fork of Kiri.",
+      "approach": "Docker-compatible API, reproducible Nix packaging and isolated deployment goals.",
+      "limitation": "Production migration and workload acceptance remain open.",
+      "tags": [
+        "Rust",
+        "Containers",
+        "Nix"
+      ],
+      "source": "https://github.com/sguzman/caskel"
+    },
+    {
+      "slug": "lisp-game-lab",
+      "title": "Lisp Game Lab",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Common Lisp laboratory for game architecture and graphics.",
+      "approach": "Reproducible Raylib experiments, scripted scenes and deterministic capture tooling.",
+      "limitation": "Autonomous graphics showcase campaign remains in development.",
+      "tags": [
+        "Common Lisp",
+        "Raylib",
+        "3D"
+      ],
+      "source": "https://github.com/sguzman/lisp-game-lab"
+    },
+    {
+      "slug": "architectarium",
+      "title": "Architectarium",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Architectural research ontology and interactive building gallery.",
+      "approach": "Source-linked component descriptions and independently modeled schematic specimens.",
+      "limitation": "Illustrative geometry is not a measured archaeological reconstruction.",
+      "tags": [
+        "Architecture",
+        "3D",
+        "Ontology"
+      ],
+      "source": "https://github.com/sguzman/architectarium"
+    },
+    {
+      "slug": "execarium",
+      "title": "Execarium",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Versioned shell-job description and validation library.",
+      "approach": "Strict YAML schemas, typed Rust validation and conformance fixtures.",
+      "limitation": "Validation only; does not execute commands or authorize privileges.",
+      "tags": [
+        "Rust",
+        "YAML",
+        "Validation"
+      ],
+      "source": "https://github.com/sguzman/execarium"
+    },
+    {
+      "slug": "google-drive-rclone",
+      "title": "Google Drive Rclone",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "One-way local archival orchestration for Google Drive.",
+      "approach": "Rate-limited rclone transfers with revision preservation and non-overlapping scheduling.",
+      "limitation": "Not a bidirectional sync engine; live archive completeness not verified here.",
+      "tags": [
+        "Linux",
+        "rclone",
+        "Backup"
+      ],
+      "source": "https://github.com/sguzman/google-drive-rclone"
+    },
+    {
+      "slug": "mercata",
+      "title": "Mercata",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Research atlas of online marketplaces and earning mechanisms.",
+      "approach": "Source-aware dossiers, structured research queues and economic distinctions.",
+      "limitation": "Research inventory is not completed research; no earnings guarantees.",
+      "tags": [
+        "Research",
+        "Economics",
+        "Data"
+      ],
+      "source": "https://github.com/sguzman/mercata"
+    },
+    {
+      "slug": "nomos",
+      "title": "Nomos",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Typed normative-rule registry and composition interface.",
+      "approach": "Searchable independent rules, applicability metadata and explicit draft exports.",
+      "limitation": "No automatic activation or demonstrated agent reliability.",
+      "tags": [
+        "Rules",
+        "Ontology",
+        "Web"
+      ],
+      "source": "https://github.com/sguzman/nomos"
+    },
+    {
+      "slug": "syncarium",
+      "title": "Syncarium",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Read-only multi-source archive downloader.",
+      "approach": "Rust scheduling, durable transfer checkpoints and optional rclone adapter.",
+      "limitation": "Live cloud transfer and completeness acceptance remain open.",
+      "tags": [
+        "Rust",
+        "Backup",
+        "Networking"
+      ],
+      "source": "https://github.com/sguzman/syncarium"
+    },
+    {
+      "slug": "viewsource",
+      "title": "Viewsource",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Evidence-aware research tooling for saved webpage structure.",
+      "approach": "Versioned specimen descriptions, component ontologies and local analysis queues.",
+      "limitation": "Static captures cannot establish unobserved live or server behavior.",
+      "tags": [
+        "Research",
+        "Web",
+        "Ontology"
+      ],
+      "source": "https://github.com/sguzman/viewsource"
+    },
+    {
+      "slug": "passflick",
+      "title": "Passflick",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Keyboard-first read-only password picker.",
+      "approach": "Experimental encrypted offline projection of a compatible password vault.",
+      "limitation": "Preview remains opt-in; security and migration acceptance are incomplete.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Security"
+      ],
+      "source": "https://github.com/sguzman/passflick"
+    },
+    {
+      "slug": "common-lisp-software-philosophy",
+      "title": "Common Lisp Software Philosophy",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Engineering handbook and reference toolchain implementation.",
+      "approach": "Nix-native dependency resolution, reproducible SBCL builds and executable examples.",
+      "limitation": "Application adoption and broader platform support are separately scoped.",
+      "tags": [
+        "Common Lisp",
+        "Nix",
+        "Engineering"
+      ],
+      "source": "https://github.com/sguzman/common-lisp-software-philosophy"
+    },
+    {
+      "slug": "guitar-tabs",
+      "title": "Guitar Tabs",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Interactive six-string guitar practice library.",
+      "approach": "Structured note events, fret positions and practice-oriented playback and guidance.",
+      "limitation": "Generated finger suggestions and physical playability require separate review.",
+      "tags": [
+        "Music",
+        "Web",
+        "Visualization"
+      ],
+      "source": "https://github.com/sguzman/guitar-tabs"
     }
   ]
 }
