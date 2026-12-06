@@ -52,3 +52,6 @@ Adds 20 public-source-reviewed text entries (43 total), no featured orders, no n
 
 ## Search catalog expansion 02
 Adds 20 reviewed text-only entries (63 total), no new media or featured orders. Preview only. Completion indicators to follow after pinned evidence checks.
+
+## Search catalog expansion 03
+Adds 20 reviewed text-only entries (83 total); preserves prior entries, no new media or featured selection. Preview only.

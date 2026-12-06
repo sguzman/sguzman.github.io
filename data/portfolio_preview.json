@@ -1033,6 +1033,324 @@
         "SQLite"
       ],
       "source": "https://github.com/sguzman/mexilex"
+    },
+    {
+      "slug": "mathematica-flake",
+      "title": "Mathematica Flake",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Nix packaging for Wolfram Mathematica 14.3.",
+      "approach": "Version-pinned package definition and application launcher.",
+      "limitation": "Requires a licensed proprietary installer; build not independently verified.",
+      "tags": [
+        "Nix",
+        "Wolfram"
+      ],
+      "source": "https://github.com/sguzman/mathematica-flake"
+    },
+    {
+      "slug": "game-site-scraper",
+      "title": "Game Site Scraper",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Offline game-release metadata parser.",
+      "approach": "Extracts structured metadata from saved HTML for local indexing.",
+      "limitation": "Source formats can change; no live-site scraping acceptance claimed.",
+      "tags": [
+        "Rust",
+        "Metadata"
+      ],
+      "source": "https://github.com/sguzman/game-site-scraper"
+    },
+    {
+      "slug": "twitr",
+      "title": "Twitr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Terminal tool for splitting long text into short posts.",
+      "approach": "File and interactive inputs, configurable segmentation and reusable library.",
+      "limitation": "Does not post to social accounts; formatting edge cases remain.",
+      "tags": [
+        "Rust",
+        "CLI",
+        "Text"
+      ],
+      "source": "https://github.com/sguzman/twitr"
+    },
+    {
+      "slug": "nflxport",
+      "title": "NFLXport",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "NFL data analysis and export toolkit.",
+      "approach": "Parquet caching, Polars and DuckDB queries, Wolfram Language export.",
+      "limitation": "Throughput and analytical correctness not independently benchmarked.",
+      "tags": [
+        "Rust",
+        "Data",
+        "Wolfram"
+      ],
+      "source": "https://github.com/sguzman/nflxport"
+    },
+    {
+      "slug": "cfr-to-text",
+      "title": "CFR to Text",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Code of Federal Regulations XML extraction tool.",
+      "approach": "Configurable extraction into plain text or JSONL with optional metadata.",
+      "limitation": "Designed for CFR XML rather than arbitrary legal documents.",
+      "tags": [
+        "Rust",
+        "XML",
+        "CLI"
+      ],
+      "source": "https://github.com/sguzman/cfr-to-text"
+    },
+    {
+      "slug": "quack-check",
+      "title": "Quack Check",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Deterministic PDF transcript orchestration.",
+      "approach": "Probes documents, selects extraction backends and merges chunked output with audit records.",
+      "limitation": "Extraction quality depends on input documents and backend behavior.",
+      "tags": [
+        "Rust",
+        "PDF",
+        "ETL"
+      ],
+      "source": "https://github.com/sguzman/quack-check"
+    },
+    {
+      "slug": "ria",
+      "title": "RIA",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native Rust command-line client for Archive.org.",
+      "approach": "Metadata, search and transfer interfaces with configurable retries and rate limits.",
+      "limitation": "Upstream CLI parity remains incomplete.",
+      "tags": [
+        "Rust",
+        "CLI",
+        "Archives"
+      ],
+      "source": "https://github.com/sguzman/ria"
+    },
+    {
+      "slug": "bw-password-dedup",
+      "title": "Password Dedup",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local-first credential export consolidation utility.",
+      "approach": "Conservative exact deduplication, provenance and explicit conflict review.",
+      "limitation": "Scoped synthetic-tested release; real-vault migration and exhaustive security acceptance excluded.",
+      "tags": [
+        "Rust",
+        "Security",
+        "CLI"
+      ],
+      "source": "https://github.com/sguzman/bw-password-dedup"
+    },
+    {
+      "slug": "calibre-updatr-rs",
+      "title": "Calibre Updatr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Configurable ebook metadata maintenance CLI.",
+      "approach": "Policy-driven updates, persistent state and duplicate discovery.",
+      "limitation": "Requires local Calibre tooling; metadata quality depends on source results.",
+      "tags": [
+        "Rust",
+        "EPUB",
+        "Metadata"
+      ],
+      "source": "https://github.com/sguzman/calibre-updatr-rs"
+    },
+    {
+      "slug": "wasm-edge-lab",
+      "title": "Wasm Edge Lab",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental WebAssembly service orchestration.",
+      "approach": "Manifest-based service lifecycle and runtime integration.",
+      "limitation": "Sandbox guarantees and benchmark claims not independently reproduced.",
+      "tags": [
+        "Rust",
+        "WebAssembly",
+        "Infrastructure"
+      ],
+      "source": "https://github.com/sguzman/wasm-edge-lab"
+    },
+    {
+      "slug": "symfose",
+      "title": "Symfose",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Virtual instrument and music practice application.",
+      "approach": "Soundfont-backed keyboard and song-loading experiments.",
+      "limitation": "Audio and scoring acceptance remain open.",
+      "tags": [
+        "Rust",
+        "Audio",
+        "Music"
+      ],
+      "source": "https://github.com/sguzman/symfose"
+    },
+    {
+      "slug": "chunkr",
+      "title": "Chunkr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Ebook text extraction and search ingestion CLI.",
+      "approach": "Normalizes text into chunks and supports embedding and search indexing.",
+      "limitation": "Corpus-level correctness and destructive deduplication behavior not independently tested.",
+      "tags": [
+        "Rust",
+        "Search",
+        "Embeddings"
+      ],
+      "source": "https://github.com/sguzman/chunkr"
+    },
+    {
+      "slug": "backster",
+      "title": "Backster",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental trading-strategy research bench.",
+      "approach": "TOML-configured backtests and Wolfram integration for historical analysis.",
+      "limitation": "Historical optimization does not establish future profitability.",
+      "tags": [
+        "Rust",
+        "Backtesting",
+        "Wolfram"
+      ],
+      "source": "https://github.com/sguzman/backster"
+    },
+    {
+      "slug": "iron-pony",
+      "title": "Iron Pony",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust compatibility implementation of ponysay and ponythink.",
+      "approach": "Differential tests and weighted parity requirements.",
+      "limitation": "Current parity score not established; upstream assets have separate terms.",
+      "tags": [
+        "Rust",
+        "CLI",
+        "Compatibility"
+      ],
+      "source": "https://github.com/sguzman/iron-pony"
+    },
+    {
+      "slug": "bulk-merge",
+      "title": "Bulk Merge",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Resumable bibliographic metadata ingestion utility.",
+      "approach": "Batched PostgreSQL ingestion with source-specific import paths.",
+      "limitation": "Dataset rights and operational throughput are not independently verified.",
+      "tags": [
+        "Rust",
+        "PostgreSQL",
+        "ETL"
+      ],
+      "source": "https://github.com/sguzman/bulk-merge"
+    },
+    {
+      "slug": "translate-gemma-rs",
+      "title": "Translate Gemma",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local-model Markdown translation CLI.",
+      "approach": "Cached translation workflow with markup and code-fence preservation goals.",
+      "limitation": "Translation fidelity and format preservation not independently validated.",
+      "tags": [
+        "Rust",
+        "Translation",
+        "Markdown"
+      ],
+      "source": "https://github.com/sguzman/translate-gemma-rs"
+    },
+    {
+      "slug": "rustune",
+      "title": "Rustune",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust compatibility implementation of fortune and strfile.",
+      "approach": "Reference behavior and differential parity testing.",
+      "limitation": "Current weighted parity score not established.",
+      "tags": [
+        "Rust",
+        "CLI",
+        "Compatibility"
+      ],
+      "source": "https://github.com/sguzman/rustune"
+    },
+    {
+      "slug": "oxbed",
+      "title": "Oxbed",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Embedding and retrieval research platform.",
+      "approach": "Layered ingestion, chunking, indexing and local embedding experiments.",
+      "limitation": "Version-target roadmap acceptance remains open.",
+      "tags": [
+        "Rust",
+        "Embeddings",
+        "Search"
+      ],
+      "source": "https://github.com/sguzman/oxbed"
+    },
+    {
+      "slug": "pdfizer",
+      "title": "Pdfizer",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native PDF exploration and diagnostics application.",
+      "approach": "PDFium rendering, thumbnails, caching and TTS-oriented modules.",
+      "limitation": "Platform integration and rendering regression coverage remain open.",
+      "tags": [
+        "Rust",
+        "egui",
+        "PDF"
+      ],
+      "source": "https://github.com/sguzman/pdfizer"
+    },
+    {
+      "slug": "pulsewire",
+      "title": "Pulsewire",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Time-aware feed ingestion engine and reader API.",
+      "approach": "Adaptive polling, persisted backoff, database storage and reader endpoints.",
+      "limitation": "Broader source support and overall acceptance scope remain open.",
+      "tags": [
+        "Rust",
+        "RSS",
+        "Database"
+      ],
+      "source": "https://github.com/sguzman/pulsewire"
     }
   ]
 }
