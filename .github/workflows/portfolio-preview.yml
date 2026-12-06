@@ -1,7 +1,7 @@
 name: Portfolio preview
 on:
   push:
-    branches: [portfolio-renewal, portfolio-completion, catalog-expansion-01, catalog-expansion-02, catalog-expansion-03, completion-followup-01, completion-followup-02]
+    branches: [portfolio-renewal, portfolio-completion, catalog-expansion-01, catalog-expansion-02, catalog-expansion-03, completion-followup-01, completion-followup-02, completion-followup-03]
 permissions:
   contents: read
 jobs:

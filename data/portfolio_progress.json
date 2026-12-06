@@ -280,6 +280,38 @@
       "assessed": "2026-12-06",
       "evidence": "https://github.com/sguzman/open-city-project/blob/0cd32bea2cefc01430ddd67ed4100220259cd4c9/project/registry.json",
       "note": "18/56 tasks marked complete, 16 active, 22 pending; two completed tasks lack direct evidence fields. Not overall game completion."
+    },
+    "vessel": {
+      "percent": 47,
+      "scope": "Maintained product reliability and corpus semantics checklist",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/vessel/blob/f0157c31da89ff85d6feeb149f9cbee6de74c8f0/docs/roadmap.md",
+      "note": "8/17 checked; excludes unweighted performance goals and completed architecture migration."
+    },
+    "num-chrunchr": {
+      "percent": 95,
+      "scope": "Sequence compression and power-of-two optimization roadmaps",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/num-chrunchr/blob/f036a6a862825d171a2273586527defa0f34987d/docs/roadmaps/compress-seq-roadmap.md",
+      "note": "62/65 literal checkboxes across this and docs/roadmaps/power-of-2-optimizations.md at the same revision; nested and optional items included. Not full factorization capability."
+    },
+    "guitar-tabs": {
+      "percent": 100,
+      "scope": "Canonical guitar-practice record migration",
+      "status": "Completed migration",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/guitar-tabs/blob/d9e604915b6f643f5556e5c710c85ff98ed84c6d/MIGRATION.md",
+      "note": "32/32 records compared; 636 note events preserved. Not browser QA, playability or rights clearance."
+    },
+    "music-gallery": {
+      "percent": 100,
+      "scope": "Full-arrangement preservation during guitar split",
+      "status": "Completed migration",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/music-gallery/blob/259493fa09c244242939512c90209272e36d4bf5/MIGRATION.md",
+      "note": "32/32 fullVersion records and 47/47 artifact blobs unchanged per migration record. Browser QA and four provenance records remain."
     }
   }
 }
