@@ -352,6 +352,14 @@
       "assessed": "2026-12-06",
       "evidence": "https://github.com/sguzman/caskel/blob/1eac3bc1e9cef677fa940b8bd0ef0cac58ef714d/docs/roadmap.md",
       "note": "64/100 weighted verified points; representative host and reversible cutover gates remain. Not runtime test coverage."
+    },
+    "openfoam-lab": {
+      "percent": 100,
+      "scope": "Initial local CFD environment and cavity visualization bootstrap",
+      "status": "Completed bootstrap",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/openfoam-lab/blob/951d1f45c2a7c6e4283b154b370b8926a376149e/STATUS.md",
+      "note": "Documented bootstrap complete: solver, mesh and final-field smoke checks plus user-verified ParaView rendering. Not overall CFD research completion; later experiments have unresolved checks."
     }
   }
 }

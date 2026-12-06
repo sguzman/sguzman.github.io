@@ -1798,6 +1798,58 @@
         "Visualization"
       ],
       "source": "https://github.com/sguzman/guitar-tabs"
+    },
+    {
+      "slug": "openfoam-lab",
+      "title": "OpenFOAM Lab",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local computational fluid dynamics experiment laboratory using OpenFOAM and ParaView.",
+      "approach": "Reproducible Nix environments, isolated simulation cases, mesh and numerical smoke checks, desktop visualization.",
+      "limitation": "Parked; cylinder wake and fluid maze explorations completed with scientific limitations. Dam break implemented but untested.",
+      "tags": [
+        "OpenFOAM",
+        "ParaView",
+        "CFD",
+        "Nix"
+      ],
+      "source": "https://github.com/sguzman/openfoam-lab"
+    },
+    {
+      "slug": "densia",
+      "title": "Densia",
+      "category": "research",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Comparative programming laboratory measuring code density, expressiveness and performance across six languages under shared specifications.",
+      "approach": "Independent idiomatic implementations, common fixtures, reproducible Nix toolchains and archived measurements.",
+      "limitation": "Open-ended project backlog; timings can include startup overhead and algorithms may differ. C01 remains active.",
+      "tags": [
+        "Rust",
+        "Uiua",
+        "Ruby",
+        "Programming languages",
+        "Benchmarking"
+      ],
+      "source": "https://github.com/sguzman/densia"
+    },
+    {
+      "slug": "silicra",
+      "title": "Silicra",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental hardware laboratory developing an original RISC-V personal desktop architecture and simulated processor foundations.",
+      "approach": "Machine-readable interface budgets, original RTL, independent differential regressions and generic synthesis.",
+      "limitation": "Parked at the B2b verified baseline; later frontend work unverified in recorded state. No fabricated board, physical timing or boot claim.",
+      "tags": [
+        "RISC-V",
+        "RTL",
+        "Hardware",
+        "Digital design"
+      ],
+      "source": "https://github.com/sguzman/silicra"
     }
   ]
 }
