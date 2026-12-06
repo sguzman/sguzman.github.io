@@ -264,6 +264,22 @@
       "assessed": "2026-12-06",
       "evidence": "https://github.com/sguzman/mercata/blob/aeb536f821988fab55603f1335d4aee6ceb4c96d/roadmap/progress.json",
       "note": "20-task equal mean 87.5%, rounded. Historical October 25 checkpoint excludes later Steam research; not marketplace coverage or earnings verification."
+    },
+    "fathrs": {
+      "percent": 97,
+      "scope": "Documented recovery, hardening and release hygiene roadmap",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/fathrs/blob/6e70f07438f38a9dd98af19208cd6b67fd80bea3/ROADMAP.md",
+      "note": "67/69 checklist items; tag and optional hosted release unchecked. No current release verification."
+    },
+    "open-city-project": {
+      "percent": 32,
+      "scope": "December 5 documented campaign task registry",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/open-city-project/blob/0cd32bea2cefc01430ddd67ed4100220259cd4c9/project/registry.json",
+      "note": "18/56 tasks marked complete, 16 active, 22 pending; two completed tasks lack direct evidence fields. Not overall game completion."
     }
   }
 }
