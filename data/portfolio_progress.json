@@ -328,6 +328,30 @@
       "assessed": "2026-12-06",
       "evidence": "https://github.com/sguzman/mexilex/blob/3d648bc79fc771630275eeeff3a9c971b0a1e770/ROADMAP.md",
       "note": "Source-defined weights yield 95.1%, rounded. Physical phone QA, broader regional evidence, and real upstream revision validation remain; not vocabulary coverage."
+    },
+    "pulsewire": {
+      "percent": 93,
+      "scope": "Scope-frozen adoption and resurrection weighted verification roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/pulsewire/blob/0555493a22fea0e03087a594aa25a97711bebdbf/docs/pulsewire/ROADMAP.md",
+      "note": "93/100 accepted weighted credit; home-host operational readiness and deployment unverified."
+    },
+    "profit-rat": {
+      "percent": 84,
+      "scope": "Documented bootstrap and social economy roadmap",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/profit-rat/blob/c237713f2276d841006a2d85f283256e689c0945/docs/bootstrap-roadmap.md",
+      "note": "21/25 literal checkboxes, including overlapping milestone and deliverable sections; fake-money economy only."
+    },
+    "caskel": {
+      "percent": 64,
+      "scope": "Linux runtime and reversible Docker migration verification roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/caskel/blob/1eac3bc1e9cef677fa940b8bd0ef0cac58ef714d/docs/roadmap.md",
+      "note": "64/100 weighted verified points; representative host and reversible cutover gates remain. Not runtime test coverage."
     }
   }
 }
