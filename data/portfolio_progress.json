@@ -312,6 +312,14 @@
       "assessed": "2026-12-06",
       "evidence": "https://github.com/sguzman/music-gallery/blob/259493fa09c244242939512c90209272e36d4bf5/MIGRATION.md",
       "note": "32/32 fullVersion records and 47/47 artifact blobs unchanged per migration record. Browser QA and four provenance records remain."
+    },
+    "rics": {
+      "percent": 59,
+      "scope": "Documented calendar ETL roadmap phases 0–4",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/rics/blob/90554d576cdbb7f88b400a7ba357171bfe1f6824/ROADMAP.md",
+      "note": "13/22 roadmap items checked, rounded. Foundation and pipeline documented complete; source coverage and advanced parsing remain."
     }
   }
 }
