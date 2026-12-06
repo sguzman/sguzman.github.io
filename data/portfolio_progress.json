@@ -320,6 +320,14 @@
       "assessed": "2026-12-06",
       "evidence": "https://github.com/sguzman/rics/blob/90554d576cdbb7f88b400a7ba357171bfe1f6824/ROADMAP.md",
       "note": "13/22 roadmap items checked, rounded. Foundation and pipeline documented complete; source coverage and advanced parsing remain."
+    },
+    "mexilex": {
+      "percent": 95,
+      "scope": "Bounded first-release engineering readiness",
+      "status": "Weighted roadmap estimate",
+      "assessed": "2026-12-06",
+      "evidence": "https://github.com/sguzman/mexilex/blob/3d648bc79fc771630275eeeff3a9c971b0a1e770/ROADMAP.md",
+      "note": "Source-defined weights yield 95.1%, rounded. Physical phone QA, broader regional evidence, and real upstream revision validation remain; not vocabulary coverage."
     }
   }
 }
