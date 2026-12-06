@@ -14,7 +14,7 @@ for section in data["sections"]:
     assert all(isinstance(v,str) and v.strip() for v in section.values())
 keys={"slug","title","category","tier","homepage_order","summary","approach","limitation","tags","source"}
 entries=data["entries"]
-assert len(entries)==111
+assert len(entries)==114
 slugs=set()
 orders=[]
 for e in entries:
@@ -33,7 +33,7 @@ for e in entries:
         orders.append(e["homepage_order"])
 assert not orders, "Featured selection intentionally deferred"
 assert {p.stem for p in Path("content/portfolio-preview").glob("*.md") if p.stem!="_index"}==slugs
-print("111 entries, no selected features, four disciplines, exact schema and routes validated")
+print(f"{len(entries)} entries, no selected features, four disciplines, exact schema and routes validated")
 progress=json.loads(Path("data/portfolio_progress.json").read_text())
 assert set(progress)=={"version","entries"} and progress["version"]==1
 assert set(progress["entries"])<=slugs
@@ -94,7 +94,7 @@ for slug in featured:
 for slug in slugs:
     alias=(root/"portfolio-preview"/slug/"index.html").read_text()
     assert "/work/"+slug+"/" in alias
-print("Homepage and discipline Coming soon placeholders, archive removed and search link, 111 compatibility redirects verified")
+print(f"Homepage and discipline Coming soon placeholders, archive removed and search link, {len(entries)} compatibility redirects verified")
 search=json.loads((root/"index.json").read_text())
 expected={ "/work/"+e["slug"]+"/":e for e in entries }
 assert len(search)==len(expected)
@@ -114,4 +114,4 @@ assert not Path("scripts/gh/my-public-repos.full.json").exists()
 repo_page=(root/"data/repos/index.html").read_text()
 assert "/search/" in repo_page and "/data/repos.json" not in repo_page
 print("Approved-only search index, retired raw repository inventory and generated avatar icon dimensions verified")
-print("111 searchable detail routes, 222 return/category links, 111 source links verified")
+print(f"{len(entries)} searchable detail routes, {2*len(entries)} return/category links, {len(entries)} source links verified")
