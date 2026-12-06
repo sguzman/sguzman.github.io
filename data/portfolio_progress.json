@@ -24,6 +24,70 @@
       "assessed": "2026-12-05",
       "evidence": "https://github.com/sguzman/typr/blob/a6bd9a04342247287345645be692b44f5a2a5912/docs/ROADMAP.md",
       "note": "Seven of eight milestones verified. Equal milestone weights give 87.5%, rounded to 90%; theory and publication remain."
+    },
+    "retivus": {
+      "percent": 90,
+      "scope": "Local-only v1 weighted acceptance roadmap",
+      "status": "Roadmap estimate",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/retivus/blob/91e4acc3a5a8fa86a940e4ce027be729d8622c75/ROADMAP.md",
+      "note": "Exact ledger 89/100; rounded to 90%. Physical keyboard/layout QA and release acceptance open."
+    },
+    "mathematica-mcp": {
+      "percent": 100,
+      "scope": "Stable Linux v1.0.0 MVP",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/mathematica-mcp/blob/16f13f9d1e348e9c69f366b8815129f9945ff722/docs/releases/v1.0.0.md",
+      "note": "Documented release closure; native acceptance not rerun. Windows and hardened network service excluded."
+    },
+    "vulpra": {
+      "percent": 61,
+      "scope": "Project-defined M2–M4 roadmap",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/vulpra/blob/b851b074826963009c3073ef659ae854a1a9672d/docs/vulpra/STATUS.md",
+      "note": "Existing ledger retained by project; release and security acceptance remain open."
+    },
+    "urbarium": {
+      "percent": 65,
+      "scope": "Documented P0–P3 roadmap",
+      "status": "Provisional estimate",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/urbarium/blob/c8dace5d733f579397c43f6f06cb6cee85291a20/docs/ROADMAP.md",
+      "note": "54/86 checklist items, approximately 63%, rounded to 65%. Unequal task effort; low confidence."
+    },
+    "morphos": {
+      "percent": 80,
+      "scope": "Documented geometry workspace milestones M00–M14",
+      "status": "Provisional estimate",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/morphos/blob/a70a4d789f559e3b49848e59cdc10b1b54e76a41/milestones/README.md",
+      "note": "12/15 milestones fully marked; equal milestone weights. Not verified release readiness."
+    },
+    "pelagos": {
+      "percent": 39,
+      "scope": "Jellyfin replacement acceptance roadmap M0–M6",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/pelagos/blob/d454e310c1dfe4df10e4e40497f95ca796a89fed/docs/ROADMAP.md",
+      "note": "Project-defined task mean 39.35%; pre-alpha, unchanged-client parity not established."
+    },
+    "starbyte": {
+      "percent": 92,
+      "scope": "Scheduler acceptance checkpoint only",
+      "status": "Scoped ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/starbyte/blob/9c30c09073d577d4600927b779ab607473738647/docs/roadmap.md",
+      "note": "71/77 criteria; not overall emulator completion. Native gameplay and hardware gates remain open."
+    },
+    "simurom": {
+      "percent": 100,
+      "scope": "14 documented engine capability roadmaps",
+      "status": "Checklist coverage",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/simurom/blob/7eceeb9d39767a3e04d80c845d935aa49b48a6b5/docs/roadmaps/README.md",
+      "note": "252/252 checked items across all 14 axes; not independent runtime acceptance or completion of game content."
     }
   }
 }
