@@ -176,6 +176,38 @@
       "assessed": "2026-12-05",
       "evidence": "https://github.com/sguzman/vesper/blob/e3c15ba81769ece92c66dc20812ecb01519e627e/docs/narrative-adventure-roadmap.json",
       "note": "54/100 weighted expansion points; original visual novel MVP tracked separately."
+    },
+    "intimatr": {
+      "percent": 21,
+      "scope": "Offline single-player Wine speed-control and performance HUD expansion",
+      "status": "Roadmap ledger",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/intimatr/blob/c947258102b1c6ef1ceb2437915bdfb7a8f99e7e/docs/speed-control-roadmap.md",
+      "note": "23/110 weighted points, rounded; original Windows milestones are separately implemented."
+    },
+    "otpick": {
+      "percent": 100,
+      "scope": "Accepted v1 authenticator picker MVP",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/otpick/blob/623908fa965476189b59778c2bc9aabad8884321/README.md",
+      "note": "Documented accepted MVP; no independent security audit."
+    },
+    "execarium": {
+      "percent": 100,
+      "scope": "Released original validation-only MVP",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/execarium/blob/3614ca07fbd56640b4fb209e4cb5868c99bf7605/CHANGELOG.md",
+      "note": "Original MVP release documented; later schema additions separate."
+    },
+    "common-lisp-software-philosophy": {
+      "percent": 100,
+      "scope": "Bounded handbook and Nix dependency/cache reference implementation",
+      "status": "Completed scope",
+      "assessed": "2026-12-05",
+      "evidence": "https://github.com/sguzman/common-lisp-software-philosophy/blob/bb5c2532ee458bc9bfd89725afb8feb9537b9ab9/STATE.md",
+      "note": "Documented scope closure and Linux CI; application adoption separate."
     }
   }
 }
