@@ -713,6 +713,326 @@
         "Music"
       ],
       "source": "https://github.com/sguzman/music-gallery"
+    },
+    {
+      "slug": "cinegraph",
+      "title": "Cinegraph",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local film-data warehouse and graph research tool.",
+      "approach": "Content-addressed caching, SQLite imports, Tantivy search and Oxigraph graph projection.",
+      "limitation": "External datasets have independent terms; imports were not rerun.",
+      "tags": [
+        "Rust",
+        "SQLite",
+        "RDF"
+      ],
+      "source": "https://github.com/sguzman/cinegraph"
+    },
+    {
+      "slug": "rics",
+      "title": "Rics",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Configurable calendar ETL and ICS generator.",
+      "approach": "Source adapters, normalized events and batch synchronization reports.",
+      "limitation": "Source drift and event identity policies require maintenance.",
+      "tags": [
+        "Rust",
+        "Calendar",
+        "ETL"
+      ],
+      "source": "https://github.com/sguzman/rics"
+    },
+    {
+      "slug": "rivetr",
+      "title": "Rivetr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native desktop task-management application.",
+      "approach": "Local task datastore, Kanban and calendar views, ICS import.",
+      "limitation": "Cross-platform and datastore parity acceptance not established.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Tasks"
+      ],
+      "source": "https://github.com/sguzman/rivetr"
+    },
+    {
+      "slug": "woven",
+      "title": "Woven",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental native Wolfram Language notebook frontend.",
+      "approach": "Rust and egui notebook interface with kernel integration modules.",
+      "limitation": "Requires local Wolfram; notebook and plotting goals remain open.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Wolfram"
+      ],
+      "source": "https://github.com/sguzman/woven"
+    },
+    {
+      "slug": "clean-tts-text",
+      "title": "Clean TTS Text",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Configurable narration-text preprocessing CLI.",
+      "approach": "Normalizes hard wrapping and formatting artifacts using profiles.",
+      "limitation": "Transformations are narration-specific.",
+      "tags": [
+        "Rust",
+        "TTS",
+        "Text"
+      ],
+      "source": "https://github.com/sguzman/clean-tts-text"
+    },
+    {
+      "slug": "sub-convtr",
+      "title": "Sub-Convtr",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Transcript and subtitle format converter.",
+      "approach": "Canonical transcript model and configuration-driven conversion.",
+      "limitation": "Lossy format boundaries require further fixtures.",
+      "tags": [
+        "Rust",
+        "Subtitles",
+        "CLI"
+      ],
+      "source": "https://github.com/sguzman/sub-convtr"
+    },
+    {
+      "slug": "zpars",
+      "title": "Zpars",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Experimental Rust archive codec and inspection tool.",
+      "approach": "Native block codec, compression/decompression and ZPAQ inspection.",
+      "limitation": "Full ZPAQ compatibility not established.",
+      "tags": [
+        "Rust",
+        "Compression",
+        "Archives"
+      ],
+      "source": "https://github.com/sguzman/zpars"
+    },
+    {
+      "slug": "zimrs",
+      "title": "Zimrs",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Offline dictionary archive ingestion toolkit.",
+      "approach": "ZIM conversion, SQLite/PostgreSQL backends, verification and reindexing.",
+      "limitation": "Backend acceptance and release reproducibility not independently checked.",
+      "tags": [
+        "Rust",
+        "Dictionary",
+        "Database"
+      ],
+      "source": "https://github.com/sguzman/zimrs"
+    },
+    {
+      "slug": "wxmatch",
+      "title": "Wxmatch",
+      "category": "engineering",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Station-level weather observation analysis CLI.",
+      "approach": "Cached multi-source observations, Parquet data and historical-day comparison.",
+      "limitation": "Broader calibration and station coverage remain open.",
+      "tags": [
+        "Rust",
+        "Weather",
+        "Parquet"
+      ],
+      "source": "https://github.com/sguzman/wxmatch"
+    },
+    {
+      "slug": "oxban",
+      "title": "Oxban",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local-first Kanban desktop application.",
+      "approach": "Shared typed Rust models, Tauri backend, Yew UI and SQLite persistence.",
+      "limitation": "No network synchronization layer.",
+      "tags": [
+        "Rust",
+        "Tauri",
+        "SQLite"
+      ],
+      "source": "https://github.com/sguzman/oxban"
+    },
+    {
+      "slug": "voltlane",
+      "title": "Voltlane",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Music sequencing and composition prototype.",
+      "approach": "Rust timeline and export core with Tauri/React editing interface.",
+      "limitation": "Audio and product ergonomics remain experimental.",
+      "tags": [
+        "Rust",
+        "Audio",
+        "Tauri"
+      ],
+      "source": "https://github.com/sguzman/voltlane"
+    },
+    {
+      "slug": "csv-to-json",
+      "title": "CSV to JSON",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Streaming tabular-data conversion CLI.",
+      "approach": "JSON and NDJSON output, alternative delimiters and optional parallel conversion.",
+      "limitation": "No independent throughput benchmark or general schema-mapping claim.",
+      "tags": [
+        "Rust",
+        "CSV",
+        "JSON"
+      ],
+      "source": "https://github.com/sguzman/csv-to-json"
+    },
+    {
+      "slug": "glyphflick",
+      "title": "Glyphflick",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "One-shot native Wayland glyph picker.",
+      "approach": "Local Unicode corpus, ranked search, virtualized grid and clipboard selection.",
+      "limitation": "Accepted v1 scope; performance depends on target host.",
+      "tags": [
+        "Rust",
+        "Wayland",
+        "GUI"
+      ],
+      "source": "https://github.com/sguzman/glyphflick"
+    },
+    {
+      "slug": "lexiva",
+      "title": "Lexiva",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Native offline-first dictionary reader.",
+      "approach": "SQLite indexed lookup, source imports and persistent reader preferences.",
+      "limitation": "Additional formats and native release acceptance remain open.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Dictionary"
+      ],
+      "source": "https://github.com/sguzman/lexiva"
+    },
+    {
+      "slug": "posthorn",
+      "title": "Posthorn",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Rust reimplementation of Mako notification daemon.",
+      "approach": "Configuration criteria, lifecycle, D-Bus and Wayland layer-shell implementation.",
+      "limitation": "Not yet a production-ready Mako replacement.",
+      "tags": [
+        "Rust",
+        "Wayland",
+        "D-Bus"
+      ],
+      "source": "https://github.com/sguzman/posthorn"
+    },
+    {
+      "slug": "sceneology",
+      "title": "Sceneology",
+      "category": "worlds",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Public laboratory for scene construction and representation.",
+      "approach": "Scene ontology, implementation registry, validation and curated showcase.",
+      "limitation": "Technical completion does not imply artistic showcase approval.",
+      "tags": [
+        "3D",
+        "Ontology",
+        "Simulation"
+      ],
+      "source": "https://github.com/sguzman/sceneology"
+    },
+    {
+      "slug": "trievium",
+      "title": "Trievium",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Keyboard-driven hierarchical selection launcher.",
+      "approach": "Native prefix-tree copy picker with persisted entries and separate experimental command mode.",
+      "limitation": "Command-mode expansion has outstanding acceptance gates.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Wayland"
+      ],
+      "source": "https://github.com/sguzman/trievium"
+    },
+    {
+      "slug": "typefinch",
+      "title": "Typefinch",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Local-first native typing laboratory.",
+      "approach": "Profiles, layout emulation, statistics and optional SVG profile cards.",
+      "limitation": "Physical keyboard attribution, input methods and release acceptance remain open.",
+      "tags": [
+        "Rust",
+        "egui",
+        "Typing"
+      ],
+      "source": "https://github.com/sguzman/typefinch"
+    },
+    {
+      "slug": "firefox-tts",
+      "title": "Firefox TTS",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Offline Firefox read-aloud extension.",
+      "approach": "Local Piper synthesis, synchronized highlights and CPU playback processing.",
+      "limitation": "Final writing-block and real-browser acceptance remain open.",
+      "tags": [
+        "Firefox",
+        "TTS",
+        "Piper"
+      ],
+      "source": "https://github.com/sguzman/firefox-tts"
+    },
+    {
+      "slug": "mexilex",
+      "title": "Mexilex",
+      "category": "software",
+      "tier": "gallery",
+      "homepage_order": null,
+      "summary": "Reproducible Mexican Spanish dictionary with English glosses.",
+      "approach": "Provenance-preserving corpus, SQLite lookup and static dictionary website.",
+      "limitation": "Regional labels reflect upstream evidence, not exhaustive usage classification.",
+      "tags": [
+        "Rust",
+        "Linguistics",
+        "SQLite"
+      ],
+      "source": "https://github.com/sguzman/mexilex"
     }
   ]
 }

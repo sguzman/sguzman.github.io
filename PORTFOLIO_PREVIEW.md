@@ -49,3 +49,6 @@ Owner explicitly requested empty Coming soon sections instead of an editorial ra
 
 ## Search catalog expansion 01
 Adds 20 public-source-reviewed text entries (43 total), no featured orders, no new media, no new completion percentages. Preview only; deployment subject to checks. Existing 23 entries preserved.
+
+## Search catalog expansion 02
+Adds 20 reviewed text-only entries (63 total), no new media or featured orders. Preview only. Completion indicators to follow after pinned evidence checks.
